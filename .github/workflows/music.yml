@@ -1,0 +1,42 @@
+name: Music for the next Liturgies
+
+on:
+  schedule:
+    - cron: "15 11 * * 1,4"   # Mondays and Thursdays, early morning in Louisiana
+  workflow_dispatch:          # or run it by hand: Actions tab, "Run workflow"
+
+permissions:
+  contents: write   # to save docs/music.json, which the website reads
+  issues: write     # to open the Facebook drafts
+
+concurrency:
+  group: liturgy-music
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install pdftotext (to read the sheet music)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+
+      - name: Find the music for the next Liturgies
+        env:
+          WIX_CLIENT_ID: ${{ vars.WIX_CLIENT_ID }}
+          MUSIC_PAGE_URL: ${{ vars.MUSIC_PAGE_URL }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 liturgy_music.py --out docs/music.json --open-issues
+
+      - name: Save the music list for the website
+        run: |
+          git config user.name "liturgy-music bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/music.json
+          if git diff --cached --quiet; then
+            echo "No change."
+          else
+            git commit -m "Update the music for the next Liturgies"
+            git push
+          fi
