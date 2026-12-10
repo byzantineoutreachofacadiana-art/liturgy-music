@@ -1,0 +1,478 @@
+{
+ "generated": "2026-12-09T22:18-06:00",
+ "source": {
+  "name": "Metropolitan Cantor Institute, Byzantine Catholic Archeparchy of Pittsburgh",
+  "calendar": "https://mci.archpitt.org/LiturgicalCalendar2026.html",
+  "recordings": "https://mci.archpitt.org/RecordedMusic.html"
+ },
+ "everyLiturgy": [
+  {
+   "title": "First Antiphon",
+   "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/004FirstAntiphonSunday.mp3"
+  },
+  {
+   "title": "Second Antiphon",
+   "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/005SecondAntiphonSunday.mp3"
+  },
+  {
+   "title": "Third Antiphon",
+   "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/015ThirdAntiphonSunday.mp3"
+  },
+  {
+   "title": "Entrance Hymn",
+   "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/018EntranceHymnSundayA.mp3"
+  },
+  {
+   "title": "Holy God (Trisagion)",
+   "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/023ThriceHolyHymnA.mp3"
+  },
+  {
+   "title": "Cherubic Hymn",
+   "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/038CherubikonA.mp3"
+  },
+  {
+   "title": "We praise you, we bless you",
+   "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/054AnamnesisAcclamationA.mp3"
+  },
+  {
+   "title": "Our Father",
+   "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/065LordsPrayerTone1.mp3"
+  },
+  {
+   "title": "Communion Hymn",
+   "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/077CommunionHymnSundayA.mp3"
+  },
+  {
+   "title": "Blessed be the name of the Lord",
+   "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/091BlessedbetheNameoftheLordA.mp3"
+  },
+  {
+   "title": "Many Years",
+   "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/096ManyYearsA.mp3"
+  }
+ ],
+ "liturgies": [
+  {
+   "community": "st-nicholas",
+   "communityName": "St. Nicholas of Myra",
+   "date": "2026-12-13",
+   "time": "10:00 AM",
+   "place": "St. Nicholas of Myra, 2435 South Carrollton Avenue, New Orleans",
+   "event": "",
+   "musicFor": "2026-12-13",
+   "check": "",
+   "day": "Second Sunday before the Nativity (Sunday of the Forefathers)",
+   "tone": 4,
+   "sheet_music": "https://mci.archpitt.org/sheetmusic/2026/12-13-26_Sunday_DL.pdf",
+   "provisional": false,
+   "music": [
+    {
+     "title": "Troparion of the Resurrection (Tone 4)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/217SundayTone4Troparion.mp3"
+    },
+    {
+     "title": "Troparion of the Martyrs (Tone 4)",
+     "recording": null
+    },
+    {
+     "title": "Troparion of the Forefathers (Tone 2)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/544SecondSundayBeforeNativityTroparion.mp3"
+    },
+    {
+     "title": "Kontakion of the Forefathers (Tone 6)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/545SecondSundayBeforeNativityKontakion.mp3"
+    },
+    {
+     "title": "Prokeimenon of the Forefathers (Tone 4)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/365CouncilFathersProkeimenon.mp3"
+    },
+    {
+     "title": "Prokeimenon of the Martyrs (Tone 4)",
+     "recording": null
+    },
+    {
+     "title": "Alleluia of the Forefathers (Tone 4)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/407GreatFastFirstSundayAlleluia.mp3"
+    },
+    {
+     "title": "Communion Hymn for Sunday (“Praise the Lord from the heavens”)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/077CommunionHymnSundayA.mp3"
+    },
+    {
+     "title": "Communion Hymn for the Forefathers (Psalm 32:1)",
+     "recording": null
+    },
+    {
+     "title": "Communion Hymn for the martyrs (Psalm 32:1)",
+     "recording": null
+    }
+   ],
+   "note": ""
+  },
+  {
+   "community": "st-nicholas",
+   "communityName": "St. Nicholas of Myra",
+   "date": "2026-12-20",
+   "time": "10:00 AM",
+   "place": "St. Nicholas of Myra, 2435 South Carrollton Avenue, New Orleans",
+   "event": "",
+   "musicFor": "2026-12-20",
+   "check": "",
+   "day": "Sunday before the Nativity (Sunday of the Ancestors)",
+   "tone": 5,
+   "sheet_music": "https://mci.archpitt.org/sheetmusic/2026/12-20-26_Sunday_DL.pdf",
+   "provisional": false,
+   "music": [
+    {
+     "title": "Troparion of the Resurrection (Tone 5)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/222SundayTone5Troparion.mp3"
+    },
+    {
+     "title": "Troparion of the Ancestors (Tone 2)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/546SundayBeforeNativityTroparion.mp3"
+    },
+    {
+     "title": "Troparion of the Pre-feast (Tone 4)",
+     "recording": null
+    },
+    {
+     "title": "Kontakion of the Pre-feast (Tone 3)",
+     "recording": null
+    },
+    {
+     "title": "Prokeimenon (Tone 4)",
+     "recording": null
+    },
+    {
+     "title": "Alleluia (Tone 4)",
+     "recording": null
+    },
+    {
+     "title": "Communion Hymn for Sunday (“Praise the Lord from the heavens”)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/077CommunionHymnSundayA.mp3"
+    },
+    {
+     "title": "Communion Hymn for the Ancestors (Psalm 32:1)",
+     "recording": null
+    }
+   ],
+   "note": ""
+  },
+  {
+   "community": "st-nicholas",
+   "communityName": "St. Nicholas of Myra",
+   "date": "2026-12-27",
+   "time": "10:00 AM",
+   "place": "St. Nicholas of Myra, 2435 South Carrollton Avenue, New Orleans",
+   "event": "",
+   "musicFor": "2026-12-27",
+   "check": "",
+   "day": "Sunday after Nativity; The Commemoration of the Relatives of the Lord: Saints Joseph, James and David; the Holy Apostle and First Martyr Stephen",
+   "tone": 6,
+   "sheet_music": "https://mci.archpitt.org/sheetmusic/2026/12-27-26_Sunday_DL.pdf",
+   "provisional": false,
+   "music": [
+    {
+     "title": "Troparion of the Resurrection (Tone 6)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/227SundayTone6Troparion.mp3"
+    },
+    {
+     "title": "Troparion of the Nativity (Tone 4)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/551NativityTroparion.mp3"
+    },
+    {
+     "title": "Troparion of the Sunday after the Nativity (Tone 2)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/564SundayAfterNativityTroparion.mp3"
+    },
+    {
+     "title": "Troparion of the holy first martyr Stephen (Tone 4)",
+     "recording": null
+    },
+    {
+     "title": "Kontakion of the Sunday after the Nativity (Tone 3)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/565SundayAfterNativityKontakion.mp3"
+    },
+    {
+     "title": "Prokeimenon of the Resurrection",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/229SundayTone6Prokeimenon.mp3"
+    },
+    {
+     "title": "Prokeimenon of the Sunday after the Nativity (Tone 4)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/565SundayAfterNativityKontakion.mp3"
+    },
+    {
+     "title": "Alleluia of the Sunday after the Nativity (Tone 4)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/566SundayAfterNativityAlleluia.mp3"
+    },
+    {
+     "title": "Communion Hymn for Sunday (“Praise the Lord from the heavens”)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/077CommunionHymnSundayA.mp3"
+    },
+    {
+     "title": "Communion Hymn for the Relatives of the Lord (Psalm 32:1)",
+     "recording": null
+    }
+   ],
+   "note": ""
+  },
+  {
+   "community": "st-nicholas",
+   "communityName": "St. Nicholas of Myra",
+   "date": "2027-01-03",
+   "time": "10:00 AM",
+   "place": "St. Nicholas of Myra, 2435 South Carrollton Avenue, New Orleans",
+   "event": "",
+   "musicFor": "2027-01-03",
+   "check": "",
+   "day": "Sunday before Theophany",
+   "tone": 7,
+   "sheet_music": null,
+   "provisional": true,
+   "music": [
+    {
+     "title": "Troparion of the Resurrection (Tone 7)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/232SundayTone7Troparion.mp3"
+    },
+    {
+     "title": "Kontakion of the Resurrection (Tone 7)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/233SundayTone7Kontakion.mp3"
+    },
+    {
+     "title": "Prokeimenon of the Resurrection (Tone 7)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/234SundayTone7Prokeimenon.mp3"
+    },
+    {
+     "title": "Alleluia of the Resurrection (Tone 7)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/235SundayTone7Alleluia.mp3"
+    },
+    {
+     "title": "Communion Hymn for Sunday (“Praise the Lord from the heavens”)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/077CommunionHymnSundayA.mp3"
+    }
+   ],
+   "note": "The sheet music for this day isn't posted yet, so this is the usual music for the day's tone; it may change."
+  },
+  {
+   "community": "st-nicholas",
+   "communityName": "St. Nicholas of Myra",
+   "date": "2027-01-10",
+   "time": "10:00 AM",
+   "place": "St. Nicholas of Myra, 2435 South Carrollton Avenue, New Orleans",
+   "event": "",
+   "musicFor": "2027-01-10",
+   "check": "",
+   "day": "Sunday after Theophany",
+   "tone": 8,
+   "sheet_music": null,
+   "provisional": true,
+   "music": [
+    {
+     "title": "Troparion of the Resurrection (Tone 8)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/237SundayTone8Troparion.mp3"
+    },
+    {
+     "title": "Kontakion of the Resurrection (Tone 8)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/238SundayTone8Kontakion.mp3"
+    },
+    {
+     "title": "Prokeimenon of the Resurrection (Tone 8)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/239SundayTone8Prokeimenon.mp3"
+    },
+    {
+     "title": "Alleluia of the Resurrection (Tone 8)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/240SundayTone8Alleluia.mp3"
+    },
+    {
+     "title": "Communion Hymn for Sunday (“Praise the Lord from the heavens”)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/077CommunionHymnSundayA.mp3"
+    }
+   ],
+   "note": "The sheet music for this day isn't posted yet, so this is the usual music for the day's tone; it may change."
+  },
+  {
+   "community": "acadiana",
+   "communityName": "Byzantine Outreach of Acadiana",
+   "date": "2027-01-17",
+   "time": "5:00 PM",
+   "place": "Grand Coteau Retreat Center, 1st Floor",
+   "event": "January 17: Sunday of the Publican and the Pharisee",
+   "musicFor": "2027-01-17",
+   "check": "",
+   "day": "Sunday of the Publican and the Pharisee",
+   "tone": 1,
+   "sheet_music": null,
+   "provisional": true,
+   "music": [
+    {
+     "title": "Troparion of the Resurrection (Tone 1)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/202SundayTone1Troparion.mp3"
+    },
+    {
+     "title": "Kontakion (Sunday of the Publican and Pharisee)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/401PublicanandPhariseeSundayKontakion.mp3"
+    },
+    {
+     "title": "Prokeimenon of the Resurrection (Tone 1)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/204SundayTone1Prokeimenon.mp3"
+    },
+    {
+     "title": "Alleluia of the Resurrection (Tone 1)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/205SundayTone1Alleluia.mp3"
+    },
+    {
+     "title": "Communion Hymn for Sunday (“Praise the Lord from the heavens”)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/077CommunionHymnSundayA.mp3"
+    }
+   ],
+   "note": "The sheet music for this day isn't posted yet, so this is the usual music for the day's tone; it may change."
+  },
+  {
+   "community": "st-nicholas",
+   "communityName": "St. Nicholas of Myra",
+   "date": "2027-01-17",
+   "time": "10:00 AM",
+   "place": "St. Nicholas of Myra, 2435 South Carrollton Avenue, New Orleans",
+   "event": "",
+   "musicFor": "2027-01-17",
+   "check": "",
+   "day": "Sunday of the Publican and the Pharisee",
+   "tone": 1,
+   "sheet_music": null,
+   "provisional": true,
+   "music": [
+    {
+     "title": "Troparion of the Resurrection (Tone 1)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/202SundayTone1Troparion.mp3"
+    },
+    {
+     "title": "Kontakion (Sunday of the Publican and Pharisee)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/401PublicanandPhariseeSundayKontakion.mp3"
+    },
+    {
+     "title": "Prokeimenon of the Resurrection (Tone 1)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/204SundayTone1Prokeimenon.mp3"
+    },
+    {
+     "title": "Alleluia of the Resurrection (Tone 1)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/205SundayTone1Alleluia.mp3"
+    },
+    {
+     "title": "Communion Hymn for Sunday (“Praise the Lord from the heavens”)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/077CommunionHymnSundayA.mp3"
+    }
+   ],
+   "note": "The sheet music for this day isn't posted yet, so this is the usual music for the day's tone; it may change."
+  },
+  {
+   "community": "st-nicholas",
+   "communityName": "St. Nicholas of Myra",
+   "date": "2027-01-24",
+   "time": "10:00 AM",
+   "place": "St. Nicholas of Myra, 2435 South Carrollton Avenue, New Orleans",
+   "event": "",
+   "musicFor": "2027-01-24",
+   "check": "",
+   "day": "Sunday of the Prodigal Son",
+   "tone": 2,
+   "sheet_music": null,
+   "provisional": true,
+   "music": [
+    {
+     "title": "Troparion of the Resurrection (Tone 2)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/207SundayTone2Troparion.mp3"
+    },
+    {
+     "title": "Kontakion (Sunday of the Prodigal Son)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/402ProdigalSonSundayKontakion.mp3"
+    },
+    {
+     "title": "Prokeimenon of the Resurrection (Tone 2)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/209SundayTone2Prokeimenon.mp3"
+    },
+    {
+     "title": "Alleluia of the Resurrection (Tone 2)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/210SundayTone2Alleluia.mp3"
+    },
+    {
+     "title": "Communion Hymn for Sunday (“Praise the Lord from the heavens”)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/077CommunionHymnSundayA.mp3"
+    }
+   ],
+   "note": "The sheet music for this day isn't posted yet, so this is the usual music for the day's tone; it may change."
+  },
+  {
+   "community": "st-nicholas",
+   "communityName": "St. Nicholas of Myra",
+   "date": "2027-01-31",
+   "time": "10:00 AM",
+   "place": "St. Nicholas of Myra, 2435 South Carrollton Avenue, New Orleans",
+   "event": "",
+   "musicFor": "2027-01-31",
+   "check": "",
+   "day": "Meatfare Sunday",
+   "tone": 3,
+   "sheet_music": null,
+   "provisional": true,
+   "music": [
+    {
+     "title": "Troparion of the Resurrection (Tone 3)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/212SundayTone3Troparion.mp3"
+    },
+    {
+     "title": "Kontakion of the Resurrection (Tone 3)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/213SundayTone3Kontakion.mp3"
+    },
+    {
+     "title": "Prokeimenon of the Resurrection (Tone 3)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/214SundayTone3Prokeimenon.mp3"
+    },
+    {
+     "title": "Alleluia of the Resurrection (Tone 3)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/215SundayTone3Alleluia.mp3"
+    },
+    {
+     "title": "Communion Hymn for Sunday (“Praise the Lord from the heavens”)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/077CommunionHymnSundayA.mp3"
+    }
+   ],
+   "note": "The sheet music for this day isn't posted yet, so this is the usual music for the day's tone; it may change."
+  },
+  {
+   "community": "st-nicholas",
+   "communityName": "St. Nicholas of Myra",
+   "date": "2027-02-07",
+   "time": "10:00 AM",
+   "place": "St. Nicholas of Myra, 2435 South Carrollton Avenue, New Orleans",
+   "event": "",
+   "musicFor": "2027-02-07",
+   "check": "",
+   "day": "Cheesefare Sunday",
+   "tone": 4,
+   "sheet_music": null,
+   "provisional": true,
+   "music": [
+    {
+     "title": "Troparion of the Resurrection (Tone 4)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/217SundayTone4Troparion.mp3"
+    },
+    {
+     "title": "Kontakion of the Resurrection (Tone 4)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/218SundayTone4Kontakion.mp3"
+    },
+    {
+     "title": "Prokeimenon of the Resurrection (Tone 4)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/219SundayTone4Prokeimenon.mp3"
+    },
+    {
+     "title": "Alleluia of the Resurrection (Tone 4)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/220SundayTone4Alleluia.mp3"
+    },
+    {
+     "title": "Communion Hymn for Sunday (“Praise the Lord from the heavens”)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/077CommunionHymnSundayA.mp3"
+    }
+   ],
+   "note": "The sheet music for this day isn't posted yet, so this is the usual music for the day's tone; it may change."
+  }
+ ]
+}
