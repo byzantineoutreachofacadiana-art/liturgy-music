@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T06:42-06:00",
+ "generated": "2026-12-14T06:49-06:00",
  "source": {
   "name": "Metropolitan Cantor Institute, Byzantine Catholic Archeparchy of Pittsburgh",
   "calendar": "https://mci.archpitt.org/LiturgicalCalendar2026.html",
@@ -52,63 +52,6 @@
   }
  ],
  "liturgies": [
-  {
-   "community": "st-nicholas",
-   "communityName": "St. Nicholas of Myra",
-   "date": "2026-12-13",
-   "time": "10:00 AM",
-   "place": "St. Nicholas of Myra, 2435 South Carrollton Avenue, New Orleans",
-   "event": "",
-   "musicFor": "2026-12-13",
-   "check": "",
-   "day": "Second Sunday before the Nativity (Sunday of the Forefathers)",
-   "tone": 4,
-   "sheet_music": "https://mci.archpitt.org/sheetmusic/2026/12-13-26_Sunday_DL.pdf",
-   "provisional": false,
-   "music": [
-    {
-     "title": "Troparion of the Resurrection (Tone 4)",
-     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/217SundayTone4Troparion.mp3"
-    },
-    {
-     "title": "Troparion of the Martyrs (Tone 4)",
-     "recording": null
-    },
-    {
-     "title": "Troparion of the Forefathers (Tone 2)",
-     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/544SecondSundayBeforeNativityTroparion.mp3"
-    },
-    {
-     "title": "Kontakion of the Forefathers (Tone 6)",
-     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/545SecondSundayBeforeNativityKontakion.mp3"
-    },
-    {
-     "title": "Prokeimenon of the Forefathers (Tone 4)",
-     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/365CouncilFathersProkeimenon.mp3"
-    },
-    {
-     "title": "Prokeimenon of the Martyrs (Tone 4)",
-     "recording": null
-    },
-    {
-     "title": "Alleluia of the Forefathers (Tone 4)",
-     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/407GreatFastFirstSundayAlleluia.mp3"
-    },
-    {
-     "title": "Communion Hymn for Sunday (“Praise the Lord from the heavens”)",
-     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/077CommunionHymnSundayA.mp3"
-    },
-    {
-     "title": "Communion Hymn for the Forefathers (Psalm 32:1)",
-     "recording": null
-    },
-    {
-     "title": "Communion Hymn for the martyrs (Psalm 32:1)",
-     "recording": null
-    }
-   ],
-   "note": ""
-  },
   {
    "community": "st-nicholas",
    "communityName": "St. Nicholas of Myra",
@@ -466,6 +409,47 @@
     {
      "title": "Alleluia of the Resurrection (Tone 4)",
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/220SundayTone4Alleluia.mp3"
+    },
+    {
+     "title": "Communion Hymn for Sunday (“Praise the Lord from the heavens”)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/077CommunionHymnSundayA.mp3"
+    }
+   ],
+   "note": "The sheet music for this day isn't posted yet, so this is the usual music for the day's tone; it may change."
+  },
+  {
+   "community": "st-nicholas",
+   "communityName": "St. Nicholas of Myra",
+   "date": "2027-02-14",
+   "time": "10:00 AM",
+   "place": "St. Nicholas of Myra, 2435 South Carrollton Avenue, New Orleans",
+   "event": "",
+   "musicFor": "2027-02-14",
+   "check": "",
+   "day": "First Sunday of the Great Fast (Sunday of Orthodoxy); Death of Cyril, Apostle to the Slavs",
+   "tone": 5,
+   "sheet_music": null,
+   "provisional": true,
+   "music": [
+    {
+     "title": "Troparion of the Resurrection (Tone 5)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/222SundayTone5Troparion.mp3"
+    },
+    {
+     "title": "Troparion (First Sunday of the Great Fast)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/405GreatFastFirstSundayTroparion.mp3"
+    },
+    {
+     "title": "Kontakion (First Sunday of the Great Fast)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/406GreatFastFirstSundayKontakion.mp3"
+    },
+    {
+     "title": "Prokeimenon of the Resurrection (Tone 5)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/224SundayTone5Prokeimenon.mp3"
+    },
+    {
+     "title": "Alleluia (First Sunday of the Great Fast)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/407GreatFastFirstSundayAlleluia.mp3"
     },
     {
      "title": "Communion Hymn for Sunday (“Praise the Lord from the heavens”)",
