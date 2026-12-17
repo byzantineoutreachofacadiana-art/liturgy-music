@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T06:49-06:00",
+ "generated": "2026-12-17T05:44-06:00",
  "source": {
   "name": "Metropolitan Cantor Institute, Byzantine Catholic Archeparchy of Pittsburgh",
   "calendar": "https://mci.archpitt.org/LiturgicalCalendar2026.html",
@@ -169,31 +169,35 @@
    "check": "",
    "day": "Sunday before Theophany",
    "tone": 7,
-   "sheet_music": null,
-   "provisional": true,
+   "sheet_music": "https://mci.archpitt.org/sheetmusic/2027/01-03-27_Sunday_DL.pdf",
+   "provisional": false,
    "music": [
     {
      "title": "Troparion of the Resurrection (Tone 7)",
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/232SundayTone7Troparion.mp3"
     },
     {
-     "title": "Kontakion of the Resurrection (Tone 7)",
-     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/233SundayTone7Kontakion.mp3"
+     "title": "Troparion of the Pre-feast (Tone 4)",
+     "recording": null
     },
     {
-     "title": "Prokeimenon of the Resurrection (Tone 7)",
-     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/234SundayTone7Prokeimenon.mp3"
+     "title": "Kontakion of the Pre-feast (Tone 4)",
+     "recording": null
     },
     {
-     "title": "Alleluia of the Resurrection (Tone 7)",
-     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/235SundayTone7Alleluia.mp3"
+     "title": "Prokeimenon (Tone 6)",
+     "recording": null
+    },
+    {
+     "title": "Alleluia (Tone 8)",
+     "recording": null
     },
     {
      "title": "Communion Hymn for Sunday (“Praise the Lord from the heavens”)",
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/077CommunionHymnSundayA.mp3"
     }
    ],
-   "note": "The sheet music for this day isn't posted yet, so this is the usual music for the day's tone; it may change."
+   "note": ""
   },
   {
    "community": "st-nicholas",
@@ -206,31 +210,39 @@
    "check": "",
    "day": "Sunday after Theophany",
    "tone": 8,
-   "sheet_music": null,
-   "provisional": true,
+   "sheet_music": "https://mci.archpitt.org/sheetmusic/2027/01-10-27_Sunday_DL.pdf",
+   "provisional": false,
    "music": [
     {
      "title": "Troparion of the Resurrection (Tone 8)",
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/237SundayTone8Troparion.mp3"
     },
     {
-     "title": "Kontakion of the Resurrection (Tone 8)",
-     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/238SundayTone8Kontakion.mp3"
+     "title": "Troparion of the Theophany (Tone 1)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/579TheophanyTroparion.mp3"
     },
     {
-     "title": "Prokeimenon of the Resurrection (Tone 8)",
-     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/239SundayTone8Prokeimenon.mp3"
+     "title": "Kontakion of the Theophany (Tone 4)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/580TheophanyKontakion.mp3"
     },
     {
-     "title": "Alleluia of the Resurrection (Tone 8)",
-     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/240SundayTone8Alleluia.mp3"
+     "title": "Prokeimenon of the Sunday after Theophany (Tone 1)",
+     "recording": null
+    },
+    {
+     "title": "Alleluia of the Sunday after Theophany (Tone 5)",
+     "recording": null
     },
     {
      "title": "Communion Hymn for Sunday (“Praise the Lord from the heavens”)",
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/077CommunionHymnSundayA.mp3"
+    },
+    {
+     "title": "Communion Hymn for the Theophany",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/583TheophanyCommunionHymn.mp3"
     }
    ],
-   "note": "The sheet music for this day isn't posted yet, so this is the usual music for the day's tone; it may change."
+   "note": ""
   },
   {
    "community": "acadiana",
@@ -241,17 +253,21 @@
    "event": "January 17: Sunday of the Publican and the Pharisee",
    "musicFor": "2027-01-17",
    "check": "",
-   "day": "Sunday of the Publican and the Pharisee",
+   "day": "Sunday of the Publican and the Pharisee; Anthony of Egypt, Father of Monks",
    "tone": 1,
-   "sheet_music": null,
-   "provisional": true,
+   "sheet_music": "https://mci.archpitt.org/sheetmusic/2027/01-17-27_Sunday_DL.pdf",
+   "provisional": false,
    "music": [
     {
      "title": "Troparion of the Resurrection (Tone 1)",
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/202SundayTone1Troparion.mp3"
     },
     {
-     "title": "Kontakion (Sunday of the Publican and Pharisee)",
+     "title": "Troparion of the our venerable father Anthony the Great (Tone 4)",
+     "recording": null
+    },
+    {
+     "title": "Kontakion of the Publican and the Pharisee (Tone 3)",
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/401PublicanandPhariseeSundayKontakion.mp3"
     },
     {
@@ -259,15 +275,27 @@
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/204SundayTone1Prokeimenon.mp3"
     },
     {
+     "title": "Prokeimenon of the a Venerable (Tone 7)",
+     "recording": null
+    },
+    {
      "title": "Alleluia of the Resurrection (Tone 1)",
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/205SundayTone1Alleluia.mp3"
     },
     {
+     "title": "Alleluia of the a Venerable (Tone 6)",
+     "recording": null
+    },
+    {
      "title": "Communion Hymn for Sunday (“Praise the Lord from the heavens”)",
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/077CommunionHymnSundayA.mp3"
+    },
+    {
+     "title": "Communion Hymn for the a Venerable (Psalm 111:6,7)",
+     "recording": null
     }
    ],
-   "note": "The sheet music for this day isn't posted yet, so this is the usual music for the day's tone; it may change."
+   "note": ""
   },
   {
    "community": "st-nicholas",
@@ -278,17 +306,21 @@
    "event": "",
    "musicFor": "2027-01-17",
    "check": "",
-   "day": "Sunday of the Publican and the Pharisee",
+   "day": "Sunday of the Publican and the Pharisee; Anthony of Egypt, Father of Monks",
    "tone": 1,
-   "sheet_music": null,
-   "provisional": true,
+   "sheet_music": "https://mci.archpitt.org/sheetmusic/2027/01-17-27_Sunday_DL.pdf",
+   "provisional": false,
    "music": [
     {
      "title": "Troparion of the Resurrection (Tone 1)",
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/202SundayTone1Troparion.mp3"
     },
     {
-     "title": "Kontakion (Sunday of the Publican and Pharisee)",
+     "title": "Troparion of the our venerable father Anthony the Great (Tone 4)",
+     "recording": null
+    },
+    {
+     "title": "Kontakion of the Publican and the Pharisee (Tone 3)",
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/401PublicanandPhariseeSundayKontakion.mp3"
     },
     {
@@ -296,15 +328,27 @@
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/204SundayTone1Prokeimenon.mp3"
     },
     {
+     "title": "Prokeimenon of the a Venerable (Tone 7)",
+     "recording": null
+    },
+    {
      "title": "Alleluia of the Resurrection (Tone 1)",
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/205SundayTone1Alleluia.mp3"
     },
     {
+     "title": "Alleluia of the a Venerable (Tone 6)",
+     "recording": null
+    },
+    {
      "title": "Communion Hymn for Sunday (“Praise the Lord from the heavens”)",
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/077CommunionHymnSundayA.mp3"
+    },
+    {
+     "title": "Communion Hymn for the a Venerable (Psalm 111:6,7)",
+     "recording": null
     }
    ],
-   "note": "The sheet music for this day isn't posted yet, so this is the usual music for the day's tone; it may change."
+   "note": ""
   },
   {
    "community": "st-nicholas",
@@ -317,15 +361,15 @@
    "check": "",
    "day": "Sunday of the Prodigal Son",
    "tone": 2,
-   "sheet_music": null,
-   "provisional": true,
+   "sheet_music": "https://mci.archpitt.org/sheetmusic/2027/01-24-27_Sunday_DL.pdf",
+   "provisional": false,
    "music": [
     {
      "title": "Troparion of the Resurrection (Tone 2)",
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/207SundayTone2Troparion.mp3"
     },
     {
-     "title": "Kontakion (Sunday of the Prodigal Son)",
+     "title": "Kontakion of the Prodigal Son (Tone 3)",
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/402ProdigalSonSundayKontakion.mp3"
     },
     {
@@ -333,7 +377,7 @@
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/209SundayTone2Prokeimenon.mp3"
     },
     {
-     "title": "Alleluia of the Resurrection (Tone 2)",
+     "title": "Alleluia (Tone 2)",
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/210SundayTone2Alleluia.mp3"
     },
     {
@@ -341,7 +385,7 @@
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/077CommunionHymnSundayA.mp3"
     }
    ],
-   "note": "The sheet music for this day isn't posted yet, so this is the usual music for the day's tone; it may change."
+   "note": ""
   },
   {
    "community": "st-nicholas",
@@ -354,31 +398,35 @@
    "check": "",
    "day": "Meatfare Sunday",
    "tone": 3,
-   "sheet_music": null,
-   "provisional": true,
+   "sheet_music": "https://mci.archpitt.org/sheetmusic/2027/01-31-27_Sunday_Meatfare_DL.pdf",
+   "provisional": false,
    "music": [
     {
      "title": "Troparion of the Resurrection (Tone 3)",
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/212SundayTone3Troparion.mp3"
     },
     {
-     "title": "Kontakion (Sunday of Meat-fare)",
+     "title": "Kontakion of the Meatfare Sunday (Tone 1)",
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/403MeatfareSundayKontakion.mp3"
     },
     {
-     "title": "Prokeimenon of the Resurrection (Tone 3)",
-     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/214SundayTone3Prokeimenon.mp3"
+     "title": "Prokeimenon of the Meatfare Sunday (Tone 3)",
+     "recording": null
     },
     {
-     "title": "Alleluia of the Resurrection (Tone 3)",
-     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/215SundayTone3Alleluia.mp3"
+     "title": "Alleluia of the Meatfare Sunday (Tone 8)",
+     "recording": null
     },
     {
      "title": "Communion Hymn for Sunday (“Praise the Lord from the heavens”)",
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/077CommunionHymnSundayA.mp3"
+    },
+    {
+     "title": "Communion Hymn for the righteous ones (Psalm 32:1)",
+     "recording": null
     }
    ],
-   "note": "The sheet music for this day isn't posted yet, so this is the usual music for the day's tone; it may change."
+   "note": ""
   },
   {
    "community": "st-nicholas",
@@ -391,31 +439,31 @@
    "check": "",
    "day": "Cheesefare Sunday",
    "tone": 4,
-   "sheet_music": null,
-   "provisional": true,
+   "sheet_music": "https://mci.archpitt.org/sheetmusic/2027/02-07-27_Sunday_Cheesefare_DL.pdf",
+   "provisional": false,
    "music": [
     {
      "title": "Troparion of the Resurrection (Tone 4)",
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/217SundayTone4Troparion.mp3"
     },
     {
-     "title": "Kontakion (Sunday of Cheese-fare)",
+     "title": "Kontakion of the Cheesefare Sunday (Tone 6)",
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/404CheesefareSundayKontakion.mp3"
     },
     {
-     "title": "Prokeimenon of the Resurrection (Tone 4)",
-     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/219SundayTone4Prokeimenon.mp3"
+     "title": "Prokeimenon of the Cheesefare Sunday (Tone 8)",
+     "recording": null
     },
     {
-     "title": "Alleluia of the Resurrection (Tone 4)",
-     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/220SundayTone4Alleluia.mp3"
+     "title": "Alleluia of the Cheesefare Sunday (Tone 6)",
+     "recording": null
     },
     {
      "title": "Communion Hymn for Sunday (“Praise the Lord from the heavens”)",
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/077CommunionHymnSundayA.mp3"
     }
    ],
-   "note": "The sheet music for this day isn't posted yet, so this is the usual music for the day's tone; it may change."
+   "note": ""
   },
   {
    "community": "st-nicholas",
