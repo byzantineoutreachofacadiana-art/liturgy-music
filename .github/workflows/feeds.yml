@@ -1,4 +1,4 @@
-name: Calendar feeds
+name: Calendar feeds and Family Corner
 
 on:
   schedule:
@@ -6,10 +6,10 @@ on:
   workflow_dispatch:        # or run it by hand: Actions tab, "Run workflow"
   push:
     branches: [main]
-    paths: ["feeds.py", "readings.py", "lectionary.json", ".github/workflows/feeds.yml"]
+    paths: ["feeds.py", "family.py", "readings.py", "lectionary.json", ".github/workflows/feeds.yml"]
 
 permissions:
-  contents: write   # to save docs/calendar/*.ics, which GitHub Pages serves
+  contents: write   # to save docs/calendar/*.ics and docs/family.json, which GitHub Pages serves
 
 concurrency:
   group: liturgy-music   # the same group as the music workflow, so their commits never collide
@@ -22,22 +22,25 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Check the feed code
-        run: python3 -m unittest -q test_feeds
+        run: python3 -m unittest -q test_feeds test_family
 
       - name: Write the calendar feeds
         env:
           WIX_CLIENT_ID: ${{ vars.WIX_CLIENT_ID }}
         run: python3 feeds.py --out docs/calendar
 
+      - name: Read this month's activities for the Family Corner page
+        run: python3 family.py --out docs/family.json
+
       - name: Save them for GitHub Pages
         run: |
           git config user.name "liturgy-music bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/calendar
+          git add docs/calendar docs/family.json
           if git diff --cached --quiet; then
             echo "No change."
           else
-            git commit -m "Update the calendar feeds"
+            git commit -m "Update the calendar feeds and Family Corner activities"
             git pull --rebase -q
             git push
           fi

@@ -48,6 +48,17 @@ them there. The fasting follows the rules on the website's Pray page: `fasting()
 copy of `fastFor()` in the website's `site.js` (all 1,461 days of 2025-2028 compared identical on December 20, 2026),
 so a change to one needs the same change in the other. `test_feeds.py` checks a few cases.
 
+## Family Corner activities
+
+The same morning run reads Byzimom's [ByziKids activities page](https://www.byzimom.com/byzikids-magazine-extras), which
+lists each month's feasts with Byzimom's crafts, recipes and printables, and saves them as
+[`family.json`](https://byzantineoutreachofacadiana-art.github.io/liturgy-music/family.json) (`family.py`). The website's
+Family Corner page shows the current month from it, so it changes by itself on the first of each month. It keeps each
+dated feast and its first four links (only links to Byzimom, its files, its Google Docs and Drive, and the Cantor
+Institute), leaves out days dated by the Eastern Pascha, and marks days that move with Pascha, which the website shows only
+when Byzimom's month is this year's. The page is hand-made, so `family.py` reads it cautiously; if it ever reads badly
+(fewer than six months, or under two feasts this month), the last good `family.json` stays. `test_family.py` checks the rules.
+
 ## Settings (repository *Settings → Secrets and variables → Actions → Variables*)
 
 | Variable | What it is |
