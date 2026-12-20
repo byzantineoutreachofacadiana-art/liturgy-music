@@ -1,0 +1,199 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Byzantine Catholic Louisiana//Calendar feeds//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Nicholas of Myra (New Orleans)
+X-WR-CALDESC:Divine Liturgy at St. Nicholas of Myra Byzantine Catholic Chur
+ ch in New Orleans. From byzantinecatholiclouisiana.com
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:st-nicholas-sunday-liturgy@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=America/Chicago:20260104T100000
+DTEND;TZID=America/Chicago:20260104T111500
+SUMMARY:Divine Liturgy at St. Nicholas of Myra
+LOCATION:St. Nicholas of Myra Byzantine Catholic Church\, 2435 South Carrol
+ lton Avenue\, New Orleans\, LA 70118
+DESCRIPTION:Every Sunday at 10:00 AM\; visitors are welcome. On holy days t
+ he times vary: please contact the parish (stnicholasnola@yahoo.com).\n\nPl
+ an a visit: https://www.byzantinecatholiclouisiana.com/visit.html
+URL:https://www.byzantinecatholiclouisiana.com/visit.html
+RRULE:FREQ=WEEKLY;BYDAY=SU
+END:VEVENT
+BEGIN:VEVENT
+UID:st-nicholas-presanctified-20260218@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=America/Chicago:20260218T180000
+DTEND;TZID=America/Chicago:20260218T191500
+SUMMARY:Presanctified Liturgy at St. Nicholas of Myra
+LOCATION:St. Nicholas of Myra Byzantine Catholic Church\, 2435 South Carrol
+ lton Avenue\, New Orleans\, LA 70118
+DESCRIPTION:The Liturgy of the Presanctified Gifts\, on the Wednesdays of t
+ he Great Fast at 6:00 PM.\n\nPlan a visit: https://www.byzantinecatholiclo
+ uisiana.com/visit.html
+URL:https://www.byzantinecatholiclouisiana.com/visit.html
+END:VEVENT
+BEGIN:VEVENT
+UID:st-nicholas-presanctified-20260225@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=America/Chicago:20260225T180000
+DTEND;TZID=America/Chicago:20260225T191500
+SUMMARY:Presanctified Liturgy at St. Nicholas of Myra
+LOCATION:St. Nicholas of Myra Byzantine Catholic Church\, 2435 South Carrol
+ lton Avenue\, New Orleans\, LA 70118
+DESCRIPTION:The Liturgy of the Presanctified Gifts\, on the Wednesdays of t
+ he Great Fast at 6:00 PM.\n\nPlan a visit: https://www.byzantinecatholiclo
+ uisiana.com/visit.html
+URL:https://www.byzantinecatholiclouisiana.com/visit.html
+END:VEVENT
+BEGIN:VEVENT
+UID:st-nicholas-presanctified-20260304@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=America/Chicago:20260304T180000
+DTEND;TZID=America/Chicago:20260304T191500
+SUMMARY:Presanctified Liturgy at St. Nicholas of Myra
+LOCATION:St. Nicholas of Myra Byzantine Catholic Church\, 2435 South Carrol
+ lton Avenue\, New Orleans\, LA 70118
+DESCRIPTION:The Liturgy of the Presanctified Gifts\, on the Wednesdays of t
+ he Great Fast at 6:00 PM.\n\nPlan a visit: https://www.byzantinecatholiclo
+ uisiana.com/visit.html
+URL:https://www.byzantinecatholiclouisiana.com/visit.html
+END:VEVENT
+BEGIN:VEVENT
+UID:st-nicholas-presanctified-20260311@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=America/Chicago:20260311T180000
+DTEND;TZID=America/Chicago:20260311T191500
+SUMMARY:Presanctified Liturgy at St. Nicholas of Myra
+LOCATION:St. Nicholas of Myra Byzantine Catholic Church\, 2435 South Carrol
+ lton Avenue\, New Orleans\, LA 70118
+DESCRIPTION:The Liturgy of the Presanctified Gifts\, on the Wednesdays of t
+ he Great Fast at 6:00 PM.\n\nPlan a visit: https://www.byzantinecatholiclo
+ uisiana.com/visit.html
+URL:https://www.byzantinecatholiclouisiana.com/visit.html
+END:VEVENT
+BEGIN:VEVENT
+UID:st-nicholas-presanctified-20260318@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=America/Chicago:20260318T180000
+DTEND;TZID=America/Chicago:20260318T191500
+SUMMARY:Presanctified Liturgy at St. Nicholas of Myra
+LOCATION:St. Nicholas of Myra Byzantine Catholic Church\, 2435 South Carrol
+ lton Avenue\, New Orleans\, LA 70118
+DESCRIPTION:The Liturgy of the Presanctified Gifts\, on the Wednesdays of t
+ he Great Fast at 6:00 PM.\n\nPlan a visit: https://www.byzantinecatholiclo
+ uisiana.com/visit.html
+URL:https://www.byzantinecatholiclouisiana.com/visit.html
+END:VEVENT
+BEGIN:VEVENT
+UID:st-nicholas-presanctified-20260325@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=America/Chicago:20260325T180000
+DTEND;TZID=America/Chicago:20260325T191500
+SUMMARY:Presanctified Liturgy at St. Nicholas of Myra
+LOCATION:St. Nicholas of Myra Byzantine Catholic Church\, 2435 South Carrol
+ lton Avenue\, New Orleans\, LA 70118
+DESCRIPTION:The Liturgy of the Presanctified Gifts\, on the Wednesdays of t
+ he Great Fast at 6:00 PM.\n\nPlan a visit: https://www.byzantinecatholiclo
+ uisiana.com/visit.html
+URL:https://www.byzantinecatholiclouisiana.com/visit.html
+END:VEVENT
+BEGIN:VEVENT
+UID:st-nicholas-presanctified-20270210@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=America/Chicago:20270210T180000
+DTEND;TZID=America/Chicago:20270210T191500
+SUMMARY:Presanctified Liturgy at St. Nicholas of Myra
+LOCATION:St. Nicholas of Myra Byzantine Catholic Church\, 2435 South Carrol
+ lton Avenue\, New Orleans\, LA 70118
+DESCRIPTION:The Liturgy of the Presanctified Gifts\, on the Wednesdays of t
+ he Great Fast at 6:00 PM.\n\nPlan a visit: https://www.byzantinecatholiclo
+ uisiana.com/visit.html
+URL:https://www.byzantinecatholiclouisiana.com/visit.html
+END:VEVENT
+BEGIN:VEVENT
+UID:st-nicholas-presanctified-20270217@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=America/Chicago:20270217T180000
+DTEND;TZID=America/Chicago:20270217T191500
+SUMMARY:Presanctified Liturgy at St. Nicholas of Myra
+LOCATION:St. Nicholas of Myra Byzantine Catholic Church\, 2435 South Carrol
+ lton Avenue\, New Orleans\, LA 70118
+DESCRIPTION:The Liturgy of the Presanctified Gifts\, on the Wednesdays of t
+ he Great Fast at 6:00 PM.\n\nPlan a visit: https://www.byzantinecatholiclo
+ uisiana.com/visit.html
+URL:https://www.byzantinecatholiclouisiana.com/visit.html
+END:VEVENT
+BEGIN:VEVENT
+UID:st-nicholas-presanctified-20270224@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=America/Chicago:20270224T180000
+DTEND;TZID=America/Chicago:20270224T191500
+SUMMARY:Presanctified Liturgy at St. Nicholas of Myra
+LOCATION:St. Nicholas of Myra Byzantine Catholic Church\, 2435 South Carrol
+ lton Avenue\, New Orleans\, LA 70118
+DESCRIPTION:The Liturgy of the Presanctified Gifts\, on the Wednesdays of t
+ he Great Fast at 6:00 PM.\n\nPlan a visit: https://www.byzantinecatholiclo
+ uisiana.com/visit.html
+URL:https://www.byzantinecatholiclouisiana.com/visit.html
+END:VEVENT
+BEGIN:VEVENT
+UID:st-nicholas-presanctified-20270303@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=America/Chicago:20270303T180000
+DTEND;TZID=America/Chicago:20270303T191500
+SUMMARY:Presanctified Liturgy at St. Nicholas of Myra
+LOCATION:St. Nicholas of Myra Byzantine Catholic Church\, 2435 South Carrol
+ lton Avenue\, New Orleans\, LA 70118
+DESCRIPTION:The Liturgy of the Presanctified Gifts\, on the Wednesdays of t
+ he Great Fast at 6:00 PM.\n\nPlan a visit: https://www.byzantinecatholiclo
+ uisiana.com/visit.html
+URL:https://www.byzantinecatholiclouisiana.com/visit.html
+END:VEVENT
+BEGIN:VEVENT
+UID:st-nicholas-presanctified-20270310@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=America/Chicago:20270310T180000
+DTEND;TZID=America/Chicago:20270310T191500
+SUMMARY:Presanctified Liturgy at St. Nicholas of Myra
+LOCATION:St. Nicholas of Myra Byzantine Catholic Church\, 2435 South Carrol
+ lton Avenue\, New Orleans\, LA 70118
+DESCRIPTION:The Liturgy of the Presanctified Gifts\, on the Wednesdays of t
+ he Great Fast at 6:00 PM.\n\nPlan a visit: https://www.byzantinecatholiclo
+ uisiana.com/visit.html
+URL:https://www.byzantinecatholiclouisiana.com/visit.html
+END:VEVENT
+BEGIN:VEVENT
+UID:st-nicholas-presanctified-20270317@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=America/Chicago:20270317T180000
+DTEND;TZID=America/Chicago:20270317T191500
+SUMMARY:Presanctified Liturgy at St. Nicholas of Myra
+LOCATION:St. Nicholas of Myra Byzantine Catholic Church\, 2435 South Carrol
+ lton Avenue\, New Orleans\, LA 70118
+DESCRIPTION:The Liturgy of the Presanctified Gifts\, on the Wednesdays of t
+ he Great Fast at 6:00 PM.\n\nPlan a visit: https://www.byzantinecatholiclo
+ uisiana.com/visit.html
+URL:https://www.byzantinecatholiclouisiana.com/visit.html
+END:VEVENT
+END:VCALENDAR

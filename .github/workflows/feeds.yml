@@ -1,0 +1,43 @@
+name: Calendar feeds
+
+on:
+  schedule:
+    - cron: "40 10 * * *"   # every day, early morning in Louisiana
+  workflow_dispatch:        # or run it by hand: Actions tab, "Run workflow"
+  push:
+    branches: [main]
+    paths: ["feeds.py", "readings.py", "lectionary.json", ".github/workflows/feeds.yml"]
+
+permissions:
+  contents: write   # to save docs/calendar/*.ics, which GitHub Pages serves
+
+concurrency:
+  group: liturgy-music   # the same group as the music workflow, so their commits never collide
+  cancel-in-progress: false
+
+jobs:
+  feeds:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the feed code
+        run: python3 -m unittest -q test_feeds
+
+      - name: Write the calendar feeds
+        env:
+          WIX_CLIENT_ID: ${{ vars.WIX_CLIENT_ID }}
+        run: python3 feeds.py --out docs/calendar
+
+      - name: Save them for GitHub Pages
+        run: |
+          git config user.name "liturgy-music bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/calendar
+          if git diff --cached --quiet; then
+            echo "No change."
+          else
+            git commit -m "Update the calendar feeds"
+            git pull --rebase -q
+            git push
+          fi

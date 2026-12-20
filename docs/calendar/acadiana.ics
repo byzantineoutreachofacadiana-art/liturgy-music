@@ -1,0 +1,112 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Byzantine Catholic Louisiana//Calendar feeds//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Byzantine Outreach of Acadiana
+X-WR-CALDESC:Divine Liturgies and events of the Byzantine Outreach of Acadi
+ ana in Grand Coteau (Louisiana). From byzantinecatholiclouisiana.com
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:wix-event-147e2789-d595-45e5-a46e-ff3c9e38809b@byzantinecatholiclouisia
+ na.com
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=America/Chicago:20270117T170000
+DTEND;TZID=America/Chicago:20270117T190000
+SUMMARY:January 17: Sunday of the Publican and the Pharisee
+LOCATION:Grand Coteau Retreat Center\, 1st Floor\, 313 E. M.L.K. Jr. Dr.\, 
+ Grand Coteau\, LA 70541
+DESCRIPTION:Our pre-Lenten Divine Liturgy will be held Sunday\, January 17.
+  We will enjoy our last non-fasting meal together following liturgy.\n\nDe
+ tails and RSVP: https://www.byzantinecatholiclouisiana.com/event.html?e=ja
+ nuary-17-sunday-of-the-publican-and-the-pharisee
+URL:https://www.byzantinecatholiclouisiana.com/event.html?e=january-17-sund
+ ay-of-the-publican-and-the-pharisee
+END:VEVENT
+BEGIN:VEVENT
+UID:wix-event-f964044a-e56b-46ae-aa9b-8053834b9396@byzantinecatholiclouisia
+ na.com
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=America/Chicago:20270228T170000
+DTEND;TZID=America/Chicago:20270228T190000
+SUMMARY:February 28: Third Sunday of the Great Fast (Veneration of the Cros
+ s)
+LOCATION:Grand Coteau Retreat Center\, 1st Floor\, 313 E. M.L.K. Jr. Dr.\, 
+ Grand Coteau\, LA 70541
+DESCRIPTION:Divine Liturgy at 5:00 PM. The midpoint of Great Lent: we vener
+ ate the Cross for strength to complete the fast. Fulfills Sunday obligatio
+ n for Catholics. All are welcome\, no prior experience needed.\n\nDetails 
+ and RSVP: https://www.byzantinecatholiclouisiana.com/event.html?e=february
+ -28-third-sunday-of-the-great-fast-veneration-of-the-cross
+URL:https://www.byzantinecatholiclouisiana.com/event.html?e=february-28-thi
+ rd-sunday-of-the-great-fast-veneration-of-the-cross
+END:VEVENT
+BEGIN:VEVENT
+UID:wix-event-1112bef8-80cd-4729-8e6c-882bd2f10f3c@byzantinecatholiclouisia
+ na.com
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=America/Chicago:20270321T170000
+DTEND;TZID=America/Chicago:20270321T190000
+SUMMARY:March 21: Palm Sunday
+LOCATION:Grand Coteau Retreat Center\, 1st Floor\, 313 E. M.L.K. Jr. Dr.\, 
+ Grand Coteau\, LA 70541
+DESCRIPTION:Divine Liturgy at 5:00 PM. The Entrance of the Lord into Jerusa
+ lem: Holy Week begins. Fulfills Sunday obligation for Catholics. All are w
+ elcome\, no prior experience needed.\n\nDetails and RSVP: https://www.byza
+ ntinecatholiclouisiana.com/event.html?e=march-21-palm-sunday
+URL:https://www.byzantinecatholiclouisiana.com/event.html?e=march-21-palm-s
+ unday
+END:VEVENT
+BEGIN:VEVENT
+UID:wix-event-f062bd2e-cfd2-41bb-a47a-78fc47a0fa43@byzantinecatholiclouisia
+ na.com
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=America/Chicago:20270418T170000
+DTEND;TZID=America/Chicago:20270418T190000
+SUMMARY:April 18: Sunday of the Paralytic
+LOCATION:Grand Coteau Retreat Center\, 1st Floor\, 313 E. M.L.K. Jr. Dr.\, 
+ Grand Coteau\, LA 70541
+DESCRIPTION:Divine Liturgy at 5:00 PM. After Pascha\, we remember the heali
+ ng of the paralytic at Bethesda. Fulfills Sunday obligation for Catholics.
+  All are welcome\, no prior experience needed.\n\nDetails and RSVP: https:
+ //www.byzantinecatholiclouisiana.com/event.html?e=april-18-sunday-of-the-p
+ aralytic
+URL:https://www.byzantinecatholiclouisiana.com/event.html?e=april-18-sunday
+ -of-the-paralytic
+END:VEVENT
+BEGIN:VEVENT
+UID:wix-event-dfc44513-88ba-4850-91ce-b9d4598d1218@byzantinecatholiclouisia
+ na.com
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=America/Chicago:20270523T170000
+DTEND;TZID=America/Chicago:20270523T190000
+SUMMARY:May 23: All Saints Sunday
+LOCATION:Grand Coteau Retreat Center\, 1st Floor\, 313 E. M.L.K. Jr. Dr.\, 
+ Grand Coteau\, LA 70541
+DESCRIPTION:Divine Liturgy at 5:00 PM. The Sunday after Pentecost\, when we
+  honor all the saints. Fulfills Sunday obligation for Catholics. All are w
+ elcome\, no prior experience needed.\n\nDetails and RSVP: https://www.byza
+ ntinecatholiclouisiana.com/event.html?e=may-23-all-saints-sunday
+URL:https://www.byzantinecatholiclouisiana.com/event.html?e=may-23-all-sain
+ ts-sunday
+END:VEVENT
+END:VCALENDAR

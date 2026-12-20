@@ -29,6 +29,25 @@ Publican and the Pharisee"). The bot checks each title against the calendar: a
 Saturday-evening Liturgy titled for Sunday gets Sunday's music, and a title that
 doesn't match the date gets a "Check" note in its draft.
 
+## Calendar feeds
+
+Every morning `feeds.py` (workflow `feeds.yml`) writes three calendars that anyone can subscribe to in Google
+Calendar, Apple Calendar or Outlook. GitHub Pages serves them, because the Wix website can't serve `.ics` files;
+the website's Calendar page has the subscribe links.
+
+| Feed | What's in it |
+| --- | --- |
+| [`calendar/acadiana.ics`](https://byzantineoutreachofacadiana-art.github.io/liturgy-music/calendar/acadiana.ics) | The Byzantine Outreach of Acadiana's upcoming Liturgies and events, read from the Wix site each morning, so a Liturgy added, moved or cancelled there reaches subscribers within a day. |
+| [`calendar/st-nicholas.ics`](https://byzantineoutreachofacadiana-art.github.io/liturgy-music/calendar/st-nicholas.ics) | St. Nicholas of Myra: Divine Liturgy every Sunday at 10:00 AM, and the Presanctified Liturgy on the Wednesdays of the Great Fast at 6:00 PM, as the website's Plan a Visit page gives them. Change `st_nicholas_events()` if the schedule changes. |
+| [`calendar/church-year.ics`](https://byzantineoutreachofacadiana-art.github.io/liturgy-music/calendar/church-year.ics) | Every day from last month to a year ahead: the feast or saint, the readings, and the fasting. |
+
+The readings come from `readings.py` and `lectionary.json`, the Byzantine Catholic lectionary built from the
+Metropolitan Cantor Institute's lectionary, Menaion and calendars (`build_lectionary.py` rebuilds it; `test_readings.py`
+checks it). The website uses a copy of the same two files in its `lectionary/` folder, so change them here and copy
+them there. The fasting follows the rules on the website's Pray page: `fasting()` in `feeds.py` is a line-for-line
+copy of `fastFor()` in the website's `site.js` (all 1,461 days of 2025-2028 compared identical on December 20, 2026),
+so a change to one needs the same change in the other. `test_feeds.py` checks a few cases.
+
 ## Settings (repository *Settings → Secrets and variables → Actions → Variables*)
 
 | Variable | What it is |
