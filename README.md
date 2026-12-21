@@ -59,6 +59,16 @@ Institute), leaves out days dated by the Eastern Pascha, and marks days that mov
 when Byzimom's month is this year's. The page is hand-made, so `family.py` reads it cautiously; if it ever reads badly
 (fewer than six months, or under two feasts this month), the last good `family.json` stays. `test_family.py` checks the rules.
 
+## Email update drafts
+
+Visitors sign up for email updates on the website (its footer box and account page send them to a Wix form, which puts
+them on the Wix mailing list). From the 24th of each month the morning run opens an issue labelled `email-draft` with
+next month's email (`newsletter.py`): the Acadiana Liturgies from Wix Events, St. Nicholas's Sunday Liturgy (and the
+Presanctified Liturgies in the Great Fast), the month's great feasts as the website lists them, the fasting, and links
+to Family Corner and the Pray page. Someone checks it, pastes it into Wix's email tool and sends it: the bot never sends
+email. Until the issue is closed, each morning refreshes its text, so a Liturgy added in Wix later still makes it in.
+A "Check before sending" list in the issue flags anything missing. `test_newsletter.py` checks it offline.
+
 ## Settings (repository *Settings → Secrets and variables → Actions → Variables*)
 
 | Variable | What it is |

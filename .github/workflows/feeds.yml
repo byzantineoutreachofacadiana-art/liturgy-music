@@ -1,4 +1,4 @@
-name: Calendar feeds and Family Corner
+name: Calendar feeds, Family Corner and the email draft
 
 on:
   schedule:
@@ -6,10 +6,11 @@ on:
   workflow_dispatch:        # or run it by hand: Actions tab, "Run workflow"
   push:
     branches: [main]
-    paths: ["feeds.py", "family.py", "readings.py", "lectionary.json", ".github/workflows/feeds.yml"]
+    paths: ["feeds.py", "family.py", "newsletter.py", "readings.py", "lectionary.json", ".github/workflows/feeds.yml"]
 
 permissions:
   contents: write   # to save docs/calendar/*.ics and docs/family.json, which GitHub Pages serves
+  issues: write     # to open next month's email draft
 
 concurrency:
   group: liturgy-music   # the same group as the music workflow, so their commits never collide
@@ -22,7 +23,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Check the feed code
-        run: python3 -m unittest -q test_feeds test_family
+        run: python3 -m unittest -q test_feeds test_family test_newsletter
 
       - name: Write the calendar feeds
         env:
@@ -44,3 +45,9 @@ jobs:
             git pull --rebase -q
             git push
           fi
+
+      - name: Draft next month's email update (from the 24th of each month)
+        env:
+          WIX_CLIENT_ID: ${{ vars.WIX_CLIENT_ID }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 newsletter.py --open-issue
