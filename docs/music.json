@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T05:44-06:00",
+ "generated": "2026-12-21T05:51-06:00",
  "source": {
   "name": "Metropolitan Cantor Institute, Byzantine Catholic Archeparchy of Pittsburgh",
   "calendar": "https://mci.archpitt.org/LiturgicalCalendar2026.html",
@@ -52,55 +52,6 @@
   }
  ],
  "liturgies": [
-  {
-   "community": "st-nicholas",
-   "communityName": "St. Nicholas of Myra",
-   "date": "2026-12-20",
-   "time": "10:00 AM",
-   "place": "St. Nicholas of Myra, 2435 South Carrollton Avenue, New Orleans",
-   "event": "",
-   "musicFor": "2026-12-20",
-   "check": "",
-   "day": "Sunday before the Nativity (Sunday of the Ancestors)",
-   "tone": 5,
-   "sheet_music": "https://mci.archpitt.org/sheetmusic/2026/12-20-26_Sunday_DL.pdf",
-   "provisional": false,
-   "music": [
-    {
-     "title": "Troparion of the Resurrection (Tone 5)",
-     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/222SundayTone5Troparion.mp3"
-    },
-    {
-     "title": "Troparion of the Ancestors (Tone 2)",
-     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/546SundayBeforeNativityTroparion.mp3"
-    },
-    {
-     "title": "Troparion of the Pre-feast (Tone 4)",
-     "recording": null
-    },
-    {
-     "title": "Kontakion of the Pre-feast (Tone 3)",
-     "recording": null
-    },
-    {
-     "title": "Prokeimenon (Tone 4)",
-     "recording": null
-    },
-    {
-     "title": "Alleluia (Tone 4)",
-     "recording": null
-    },
-    {
-     "title": "Communion Hymn for Sunday (“Praise the Lord from the heavens”)",
-     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/077CommunionHymnSundayA.mp3"
-    },
-    {
-     "title": "Communion Hymn for the Ancestors (Psalm 32:1)",
-     "recording": null
-    }
-   ],
-   "note": ""
-  },
   {
    "community": "st-nicholas",
    "communityName": "St. Nicholas of Myra",
@@ -498,6 +449,43 @@
     {
      "title": "Alleluia (First Sunday of the Great Fast)",
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/407GreatFastFirstSundayAlleluia.mp3"
+    },
+    {
+     "title": "Communion Hymn for Sunday (“Praise the Lord from the heavens”)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/077CommunionHymnSundayA.mp3"
+    }
+   ],
+   "note": "The sheet music for this day isn't posted yet, so this is the usual music for the day's tone; it may change."
+  },
+  {
+   "community": "st-nicholas",
+   "communityName": "St. Nicholas of Myra",
+   "date": "2027-02-21",
+   "time": "10:00 AM",
+   "place": "St. Nicholas of Myra, 2435 South Carrollton Avenue, New Orleans",
+   "event": "",
+   "musicFor": "2027-02-21",
+   "check": "",
+   "day": "Second Sunday of the Great Fast (St. Gregory Palamas)",
+   "tone": 6,
+   "sheet_music": null,
+   "provisional": true,
+   "music": [
+    {
+     "title": "Troparion of the Resurrection (Tone 6)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/227SundayTone6Troparion.mp3"
+    },
+    {
+     "title": "Kontakion (Second Sunday of the Great Fast)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/408GreatFastSecondSundayKontakion.mp3"
+    },
+    {
+     "title": "Prokeimenon of the Resurrection (Tone 6)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/229SundayTone6Prokeimenon.mp3"
+    },
+    {
+     "title": "Alleluia of the Resurrection (Tone 6)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/230SundayTone6Alleluia.mp3"
     },
     {
      "title": "Communion Hymn for Sunday (“Praise the Lord from the heavens”)",
