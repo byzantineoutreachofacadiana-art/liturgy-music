@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Email the website's subscribers the readings and sheet music, five days before each Liturgy.
+"""Email the website's subscribers the readings and sheet music, five days before each Outreach of Acadiana Liturgy.
 
 It reads what is already published (docs/music.json from this repository and the website's daily readings),
 builds one email for the date, and sends it as a Wix Email Marketing campaign to the contacts who are
@@ -71,6 +71,9 @@ def fetch_json(url):
 
 
 # ---------------------------------------------------------------- what is due
+COMMUNITY = "acadiana"   # only the Outreach's Liturgies get an email (Michael, Dec 2026)
+
+
 def due_dates(liturgies, today):
     """The Liturgy dates whose email should go out today."""
     dates = sorted({x["date"] for x in liturgies})
@@ -82,7 +85,7 @@ def apply_notes(liturgies, notes):
     out = []
     for x in liturgies:
         fix = notes.get(x["date"], {}).get(x["community"], {})
-        if not fix.get("cancelled"):
+        if x["community"] == COMMUNITY and not fix.get("cancelled"):
             out.append(dict(x, service=fix.get("service", "Divine Liturgy"), note=fix.get("note", "")))
     return out
 
@@ -111,7 +114,6 @@ def compose(date, liturgies, days):
     here = [x for x in liturgies if x["date"] == date]
     if not here:
         return None
-    here.sort(key=lambda x: x["community"] != "st-nicholas")
     when = dt.date.fromisoformat(date)
     nice = f"{when:%A}, {when:%B} {when.day}"
     day = days.get(date, {})

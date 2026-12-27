@@ -39,20 +39,25 @@ class Tests(unittest.TestCase):
         for day, want in ((11, []), (12, ["2027-01-17"]), (14, ["2027-01-17"]), (15, [])):
             self.assertEqual(m.due_dates(LIT, dt.date(2027, 1, day)), want, day)
 
-    def test_compose_both_communities(self):
+    def test_compose_outreach_only(self):
         subject, _, page = m.compose("2027-01-17", m.apply_notes(LIT, {}), DAYS)
         self.assertEqual(subject, "Sunday, January 17: readings and sheet music")
-        self.assertLess(page.index("St. Nicholas"), page.index("Outreach"))
+        self.assertIn("Outreach", page)
+        self.assertNotIn("St. Nicholas", page)
         self.assertIn("https://bible.usccb.org/bible/1timothy/4#62004009", page)
         self.assertIn("y.pdf", page)
         self.assertIn("P &lt;1&gt;", page)
         self.assertNotIn("Matins", page)
 
     def test_notes(self):
-        notes = {"2027-01-17": {"acadiana": {"cancelled": True}, "st-nicholas": {"service": "Typica"}}}
-        _, _, page = m.compose("2027-01-17", m.apply_notes(LIT, notes), DAYS)
-        self.assertIn("Typica, 10:00 AM", page)
-        self.assertNotIn("Outreach", page)
+        _, _, page = m.compose("2027-01-17", m.apply_notes(LIT, {"2027-01-17": {"acadiana": {"service": "Typica"}}}), DAYS)
+        self.assertIn("Typica, 5:00 PM", page)
+        cancelled = m.apply_notes(LIT, {"2027-01-17": {"acadiana": {"cancelled": True}}})
+        self.assertIsNone(m.compose("2027-01-17", cancelled, DAYS))
+
+    def test_no_email_for_a_st_nicholas_only_sunday(self):
+        only = [dict(x, date="2027-01-24") for x in LIT if x["community"] == "st-nicholas"]
+        self.assertEqual(m.due_dates(m.apply_notes(only, {}), dt.date(2027, 1, 19)), [])
 
     def test_links_match_the_website(self):
         self.assertEqual(m.bible_url("Matthew 1:1").split("#")[1], "48001001")
