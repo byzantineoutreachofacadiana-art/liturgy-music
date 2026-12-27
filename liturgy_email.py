@@ -2,12 +2,13 @@
 """Email the website's subscribers the readings and sheet music, five days before each Outreach of Acadiana Liturgy.
 
 It reads what is already published (docs/music.json from this repository and the website's daily readings),
-builds one email for the date, and sends it as a Wix Email Marketing campaign to the contacts who are
-subscribed. Wix adds the unsubscribe link and keeps the list.
+builds one email for the date, and sends each subscribed contact their own copy, greeting them by first name,
+through Wix's Email Transmissions. It is sent as marketing email, so Wix adds the unsubscribe link and skips
+anyone who hasn't agreed to receive it.
 
 LITURGY_EMAIL_MODE says what a run may do:
   off   (default) print the email that is due; nothing is sent to Wix
-  test  also send it to TEST_TO only, with "[TEST]" in the subject
+  test  send it only to the subscriber whose address is TEST_TO, with "[TEST]" in the subject
   send  send it to the subscribers
 
 Run by .github/workflows/liturgy-email.yml every morning. This repository's logs are public, so nothing here
@@ -25,6 +26,7 @@ import re
 import sys
 import urllib.error
 import urllib.request
+import uuid
 from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -32,6 +34,10 @@ SITE = "https://www.byzantinecatholiclouisiana.com"
 SITE_ID = "62c843e7-860d-4e6d-923c-95d07ef702d8"
 API = "https://www.wixapis.com"
 AGENT = "liturgy-email"
+SENDER_NAME = "Byzantine Outreach of Acadiana"
+SENDER_EMAIL = "byzantineoutreachofacadiana@gmail.com"   # must be a verified sender in Wix; replies go here
+GREETING = "{{GREETING}}"
+UNSUBSCRIBE = "{{UNSUBSCRIBE_URL}}"
 CENTRAL = ZoneInfo("America/Chicago")
 
 DAYS_AHEAD = 5       # send this many days before the Liturgy ...
@@ -140,7 +146,10 @@ def compose(date, liturgies, days):
 
     tone = f"Tone {here[0]['tone']}" if here[0].get("tone") else ""
     second = " &middot; ".join(html.escape(t) for t in (also, tone) if t)
-    parts = [f"<p style='margin:0'>{html.escape(nice)}</p>"
+    parts = [f"<p>{GREETING}</p>"
+             "<p>We wanted to share the readings and music for the upcoming liturgy in case you wanted to have "
+             "access to them ahead of time. We hope to see you there.</p>"
+             f"<p style='margin:24px 0 0'>{html.escape(nice)}</p>"
              f"<h2 style='color:#5c161a;margin:4px 0'>{html.escape(name)}</h2>"
              + (f"<p style='margin:0;color:#666'>{second}</p>" if second else "")]
     for x in here:
@@ -168,7 +177,8 @@ def compose(date, liturgies, days):
                  + heading("New here?")
                  + f"<p>You are welcome. Read {link(SITE + '/questions.html', 'what to expect at a Divine Liturgy')}.</p>"
                  "<p style='font-size:13px;color:#666'>Music: Metropolitan Cantor Institute. "
-                 f"Byzantine Catholic Louisiana &middot; {link(SITE, 'byzantinecatholiclouisiana.com')}</p>")
+                 f"Byzantine Catholic Louisiana &middot; {link(SITE, 'byzantinecatholiclouisiana.com')}</p>"
+                 f"<p style='font-size:13px'><a href='{UNSUBSCRIBE}' style='color:#666'>Unsubscribe</a></p>")
     page = ("<!doctype html><html><head><meta charset='utf-8'></head><body style='margin:0;background:#fbf7ee'>"
             "<table align='center' width='100%' "
             "style='max-width:620px;font-family:Arial,sans-serif;font-size:16px;line-height:1.5;color:#222'>"
@@ -193,14 +203,16 @@ class Wix:
             raise SystemExit(f"Wix said {exc.code} to {method} {path.split('?')[0]}")
 
     def subscribers(self):
-        ids, offset = [], 0
+        """[{id, first, email}] for every subscribed contact."""
+        out, offset = [], 0
         while True:
             page = self.call("POST", "/contacts/v4/contacts/query", {"query": {
                 "filter": {"info.extendedFields.items.emailSubscriptions.subscriptionStatus": "SUBSCRIBED"},
                 "paging": {"limit": 100, "offset": offset}}}).get("contacts", [])
-            ids += [c["id"] for c in page]
+            out += [{"id": c["id"], "first": ((c.get("info") or {}).get("name") or {}).get("first", ""),
+                     "email": (c.get("primaryInfo") or {}).get("email", "")} for c in page]
             if len(page) < 100:
-                return ids
+                return out
             offset += 100
 
     def emails_left(self):
@@ -208,52 +220,75 @@ class Wix:
         return (a["package"]["monthlyQuotaAllocation"]["emails"]
                 - a.get("quotaPeriod", {}).get("quotaUsage", {}).get("emails", 0))
 
-    def find_campaign(self, subject):
-        for c in self.call("GET", "/email-marketing/v1/campaigns?paging.limit=100").get("campaigns", []):
-            if c.get("emailSubject") == subject:
-                return c
-        return None
+    def already_sent(self, subject):
+        """Contact ids that were already sent an email with this subject."""
+        done, paging = set(), {"limit": 100}
+        for _ in range(10):  # newest first; 1,000 emails is far more than the free plan sends in months
+            page = self.call("POST", "/email-transmissions/v1/email-transmissions/query",
+                             {"query": {"cursorPaging": paging}})
+            for t in page.get("emailTransmissions", []):
+                if t.get("emailSubject") != subject or t.get("status") in ("REJECTED", "ABORTED"):
+                    continue
+                for r in t.get("toRecipients", []):
+                    if not r.get("contactId"):  # better to stop than to email people twice
+                        raise SystemExit("can't tell who already has this email; nothing sent")
+                    done.add(r["contactId"])
+            cursor = ((page.get("pagingMetadata") or {}).get("cursors") or {}).get("next")
+            if not cursor:
+                break
+            paging = {"limit": 100, "cursor": cursor}
+        return done
 
-    def create(self, subject, preheader, page):
-        return self.call("POST", "/email-marketing/v1/campaigns", {
-            "composer": {"composerDataJson": json.dumps({"html": page})},
-            "campaignEditorType": {"value": "HTML"},
-            "emailSubject": subject, "emailPreheader": preheader})["campaign"]["campaignId"]
+    def send(self, contact_id, subject, page):
+        self.call("POST", "/email-transmissions/v1/email-transmissions/send", {
+            "emailTransmission": {
+                "emailSubject": subject, "emailHtmlContent": page,
+                "senderName": SENDER_NAME, "senderEmailAddress": SENDER_EMAIL,
+                "replyTo": {"emailAddress": SENDER_EMAIL},
+                "toRecipients": [{"contactId": contact_id}],
+                "type": "MARKETING", "marketingOptions": {"unsubscribeUrlPlaceholder": UNSUBSCRIBE}},
+            "idempotencyKey": str(uuid.uuid5(uuid.NAMESPACE_URL, f"{SITE}/{subject}/{contact_id}"))})
 
-    def send_test(self, campaign_id, address):
-        self.call("POST", f"/email-marketing/v1/campaigns/{campaign_id}/test", {"toEmailAddress": address})
 
-    def publish(self, campaign_id, subject, contact_ids):
-        self.call("POST", f"/email-marketing/v1/campaigns/{campaign_id}/publish", {"emailDistributionOptions": {
-            "emailSubject": subject, "contactIds": contact_ids, "activeContactsOnly": True}})
+def personalise(page, first):
+    first = " ".join(first.split())[:40]  # typed into a public sign-up form: keep it short, and escape it
+    return page.replace(GREETING, f"Good morning {html.escape(first)}," if first else "Good morning,")
 
 
 def deliver(wix, mode, email, test_to=""):
     """Send one composed email. Returns a line for the log."""
-    subject, preheader, page = email
+    subject, _, page = email
+    people = wix.subscribers()
     if mode == "test":
-        if not test_to:
-            raise SystemExit("test mode needs TEST_TO")
-        wix.send_test(wix.create("[TEST] " + subject, preheader, page), test_to)
-        return "test email sent"
-    existing = wix.find_campaign(subject)
-    if existing and existing.get("distributionStatus") != "NOT_STARTED":
-        return "already sent"
-    ids = wix.subscribers()
-    if not ids:
-        return "no subscribers"
+        people = [p for p in people if test_to and p["email"].lower() == test_to.lower()]
+        if not people:
+            raise SystemExit("TEST_TO is not a subscriber: sign up on the website with that address first")
+        subject = "[TEST] " + subject
+    else:
+        done = wix.already_sent(subject)
+        people = [p for p in people if p["id"] not in done]
+    if not people:
+        return "nobody left to send to"
     left = wix.emails_left()
-    if len(ids) > left:  # fail loudly rather than reach only part of the list
-        raise SystemExit(f"{len(ids)} subscribers but only {left} emails left this month: raise the Wix email plan")
-    campaign_id = existing["campaignId"] if existing else wix.create(subject, preheader, page)
-    wix.publish(campaign_id, subject, ids)
-    return f"sent to {len(ids)} subscribers"
+    if len(people) > left:  # fail loudly rather than reach only part of the list
+        raise SystemExit(f"{len(people)} to send but only {left} emails left this month: raise the Wix email plan")
+    failed = 0
+    for p in people:
+        try:
+            wix.send(p["id"], subject, personalise(page, p["first"]))
+        except SystemExit as exc:
+            failed += 1
+            print(exc)
+    if failed:  # the next morning's run tries these again, and skips the rest
+        raise SystemExit(f"sent to {len(people) - failed}, failed for {failed}")
+    return f"sent to {len(people)}"
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--date", help="compose this Liturgy date, whether or not it is due (never sends)")
     ap.add_argument("--html", help="also write the email to this file")
+    ap.add_argument("--name", default="", help="first name to greet in the --html file")
     args = ap.parse_args()
     mode = "off" if args.date else (os.environ.get("LITURGY_EMAIL_MODE") or "off")
     if mode not in ("off", "test", "send"):
@@ -284,7 +319,7 @@ def main():
             continue
         if args.html:
             with open(args.html, "w", encoding="utf-8") as fh:
-                fh.write(email[2])
+                fh.write(personalise(email[2], args.name))
         result = deliver(wix, mode, email, os.environ.get("TEST_TO", "")) if wix else "not sent (mode off)"
         print(f"{date}: {email[0]}: {result}")
 

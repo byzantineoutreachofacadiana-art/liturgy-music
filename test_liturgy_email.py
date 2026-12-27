@@ -11,27 +11,22 @@ DAYS = {"2027-01-17": {"sets": [{"for": "Sunday", "readings": [
 
 
 class Fake:
-    def __init__(self, ids=("a", "b"), left=200, existing=None):
-        self.ids, self.left, self.existing, self.calls = list(ids), left, existing, []
+    def __init__(self, done=(), left=200, broken=()):
+        self.done, self.left, self.broken, self.sent = set(done), left, set(broken), []
 
     def subscribers(self):
-        return self.ids
+        return [{"id": "a", "first": "Ann", "email": "Ann@x.org"}, {"id": "b", "first": "", "email": "b@x.org"}]
 
     def emails_left(self):
         return self.left
 
-    def find_campaign(self, subject):
-        return self.existing
+    def already_sent(self, subject):
+        return self.done
 
-    def create(self, *a):
-        self.calls.append(("create", a[0]))
-        return "c1"
-
-    def send_test(self, *a):
-        self.calls.append(("test",) + a)
-
-    def publish(self, cid, subject, ids):
-        self.calls.append(("publish", cid, len(ids)))
+    def send(self, contact_id, subject, page):
+        if contact_id in self.broken:
+            raise SystemExit("Wix said 400")
+        self.sent.append((contact_id, subject, page))
 
 
 class Tests(unittest.TestCase):
@@ -65,21 +60,31 @@ class Tests(unittest.TestCase):
         self.assertEqual(m.bible_url("Revelation 1:1").split("#")[1], "74001001")
 
     def test_deliver(self):
-        email = ("S", "p", "<p>")
+        email = ("S", "p", "<p>{{GREETING}}</p>")
         w = Fake()
-        self.assertEqual(m.deliver(w, "send", email), "sent to 2 subscribers")
-        self.assertEqual(w.calls, [("create", "S"), ("publish", "c1", 2)])
-        w = Fake(existing={"campaignId": "c0", "distributionStatus": "COMPLETED"})
-        self.assertEqual(m.deliver(w, "send", email), "already sent")
-        self.assertEqual(w.calls, [])
-        w = Fake(existing={"campaignId": "c0", "distributionStatus": "NOT_STARTED"})
+        self.assertEqual(m.deliver(w, "send", email), "sent to 2")
+        self.assertEqual(w.sent, [("a", "S", "<p>Good morning Ann,</p>"), ("b", "S", "<p>Good morning,</p>")])
+        w = Fake(done={"a"})
         m.deliver(w, "send", email)
-        self.assertEqual(w.calls, [("publish", "c0", 2)])
+        self.assertEqual([x[0] for x in w.sent], ["b"])
+        self.assertEqual(m.deliver(Fake(done={"a", "b"}), "send", email), "nobody left to send to")
         with self.assertRaises(SystemExit):
             m.deliver(Fake(left=1), "send", email)
+        w = Fake(broken={"a"})
+        with self.assertRaises(SystemExit):
+            m.deliver(w, "send", email)
+        self.assertEqual([x[0] for x in w.sent], ["b"])
         w = Fake()
-        m.deliver(w, "test", email, "t@example.com")
-        self.assertEqual(w.calls, [("create", "[TEST] S"), ("test", "c1", "t@example.com")])
+        m.deliver(w, "test", email, "ann@x.org")
+        self.assertEqual(w.sent, [("a", "[TEST] S", "<p>Good morning Ann,</p>")])
+        with self.assertRaises(SystemExit):
+            m.deliver(Fake(), "test", email, "stranger@x.org")
+
+    def test_greeting_and_unsubscribe(self):
+        _, _, page = m.compose("2027-01-17", m.apply_notes(LIT, {}), DAYS)
+        self.assertIn("We hope to see you there.", page)
+        self.assertIn("{{UNSUBSCRIBE_URL}}", page)
+        self.assertIn("&lt;a", m.personalise(page, "<a href=x>"))
 
 
 if __name__ == "__main__":
