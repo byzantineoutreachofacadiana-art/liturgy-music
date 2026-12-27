@@ -1,0 +1,26 @@
+name: Readings and sheet music email
+
+on:
+  schedule:
+    - cron: "30 14 * * *"   # every morning, 8:30 or 9:30 in Louisiana; it sends only when a Liturgy is 5 days off
+  workflow_dispatch:        # or run it by hand: Actions tab, "Run workflow"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: liturgy-email
+  cancel-in-progress: false
+
+jobs:
+  email:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Send the email that is due
+        env:
+          LITURGY_EMAIL_MODE: ${{ vars.LITURGY_EMAIL_MODE }}   # off (default), test or send
+          WIX_API_KEY: ${{ secrets.WIX_API_KEY }}
+          TEST_TO: ${{ secrets.TEST_TO }}
+        run: python3 liturgy_email.py
