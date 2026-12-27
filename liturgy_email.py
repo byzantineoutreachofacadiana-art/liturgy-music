@@ -37,6 +37,8 @@ CENTRAL = ZoneInfo("America/Chicago")
 DAYS_AHEAD = 5       # send this many days before the Liturgy ...
 LATEST = 3           # ... and, if that morning's run failed, no later than this many days before
 SKIP_READINGS = ("vespers", "matins")
+DIRECTIONS = ("https://www.google.com/maps/search/?api=1&query="   # the same link as Plan a Visit
+              "Grand+Coteau+Retreat+Center+313+E+MLK+Jr+Dr+Grand+Coteau+LA+70541")
 
 BOOKS = ("genesis exodus leviticus numbers deuteronomy joshua judges ruth 1samuel 2samuel 1kings 2kings "
          "1chronicles 2chronicles ezra nehemiah tobit judith esther 1maccabees 2maccabees job psalms proverbs "
@@ -95,6 +97,12 @@ def link(url, text):
     return f'<a href="{html.escape(url)}" style="color:#7b1f24">{html.escape(text)}</a>'
 
 
+def heading(text):
+    """A section heading with a dividing line above it."""
+    return ("<h3 style='color:#5c161a;border-top:1px solid #d9c9a3;padding-top:14px;margin:22px 0 8px'>"
+            f"{html.escape(text)}</h3>")
+
+
 def readings_html(day):
     out = []
     for group in (day or {}).get("sets", []):
@@ -105,8 +113,17 @@ def readings_html(day):
             url = bible_url(r["cite"])
             items.append(f'<li>{html.escape(r["label"])}: {link(url, r["cite"]) if url else html.escape(r["cite"])}</li>')
         if items:
-            out.append(f'<p style="margin-bottom:4px"><em>{html.escape(group.get("for", ""))}</em></p><ul>{"".join(items)}</ul>')
+            name = group.get("for", "")
+            if name == "Sunday":
+                name = "Sunday readings"
+            out.append(f'<p style="margin-bottom:4px"><strong>{html.escape(name)}</strong></p><ul style="margin-top:4px">{"".join(items)}</ul>')
     return "".join(out) or f"<p>See {link(SITE + '/pray.html', 'the Pray page')} for the readings.</p>"
+
+
+def song_item(song):
+    item = link(song["recording"], song["title"])
+    main = song["title"].startswith(("Troparion", "Kontakion"))  # the two people most often want to practise
+    return f"<li><strong>{item}</strong></li>" if main else f"<li>{item}</li>"
 
 
 def compose(date, liturgies, days):
@@ -118,34 +135,45 @@ def compose(date, liturgies, days):
     nice = f"{when:%A}, {when:%B} {when.day}"
     day = days.get(date, {})
     title = here[0].get("day") or day.get("day") or "Divine Liturgy"
-    subject = f"{nice}: readings and sheet music"
+    name, _, also = title.partition("; ")
+    subject = f"{name} · {when:%b} {when.day}: readings and music"
 
-    parts = [f"<h2 style='color:#5c161a;margin-bottom:4px'>{html.escape(nice)}</h2><p>{html.escape(title)}"
-             + (f" &middot; Tone {here[0]['tone']}" if here[0].get("tone") else "") + "</p>"]
+    tone = f"Tone {here[0]['tone']}" if here[0].get("tone") else ""
+    second = " &middot; ".join(html.escape(t) for t in (also, tone) if t)
+    parts = [f"<p style='margin:0'>{html.escape(nice)}</p>"
+             f"<h2 style='color:#5c161a;margin:4px 0'>{html.escape(name)}</h2>"
+             + (f"<p style='margin:0;color:#666'>{second}</p>" if second else "")]
     for x in here:
-        parts.append(f"<h3 style='color:#5c161a;margin-bottom:4px'>{html.escape(x['communityName'])}</h3>"
-                     f"<p>{html.escape(x['service'])}, {html.escape(x['time'])}<br>{html.escape(x['place'])}</p>")
-        if x["note"]:
-            parts.append(f"<p><strong>{html.escape(x['note'])}</strong></p>")
-    parts.append("<h3 style='color:#5c161a'>Readings</h3>" + readings_html(day))
+        parts.append("<div style='background:#f1e8d2;border-radius:8px;padding:14px 16px;margin-top:18px'>"
+                     f"<p style='margin:0;font-size:18px;color:#5c161a'><strong>{html.escape(x['communityName'])}</strong></p>"
+                     f"<p style='margin:6px 0'><strong>{html.escape(x['service'])}, {html.escape(x['time'])}</strong><br>"
+                     f"{html.escape(x['place'])}</p>"
+                     + (f"<p style='margin:6px 0'><strong>{html.escape(x['note'])}</strong></p>" if x["note"] else "")
+                     + f"<p style='margin:0'>{link(DIRECTIONS, 'Directions')} &nbsp;&middot;&nbsp; "
+                     f"{link(SITE + '/calendar.html', 'Details and RSVP')} &nbsp;&middot;&nbsp; "
+                     f"{link(SITE + '/calendar.html#subscribe', 'Add our Liturgies to your calendar')}</p></div>")
+    parts.append(heading("Readings") + readings_html(day))
 
-    parts.append("<h3 style='color:#5c161a'>Sheet music</h3>")
+    parts.append(heading("Music"))
     pdf = next((x["sheet_music"] for x in here if x.get("sheet_music")), None)
     if pdf:
-        parts.append(f"<p>{link(pdf, 'Open the sheet music (PDF)')}</p>")
+        parts.append(f"<p>{link(pdf, 'Full sheet music (PDF)')}</p>")
     else:
-        parts.append(f"<p>Not posted yet. Check {link(SITE + '/calendar.html#music', 'the music page')} later in the week.</p>")
+        parts.append(f"<p>The sheet music isn't posted yet. Check {link(SITE + '/calendar.html#music', 'the music page')} later in the week.</p>")
     songs = [s for s in here[0].get("music", []) if s.get("recording")]
     if songs:
-        parts.append("<p>Listen and practise the parts for this day:</p><ul>"
-                     + "".join(f"<li>{link(s['recording'], s['title'])}</li>" for s in songs) + "</ul>")
-    parts.append(f"<p>{link(SITE + '/calendar.html#music', 'All the music, including the parts sung every week')}</p>"
+        parts.append("<p style='margin-bottom:4px'>Practise the parts that change each week:</p>"
+                     f"<ul style='margin-top:4px'>{''.join(song_item(s) for s in songs)}</ul>")
+    parts.append(f"<p>{link(SITE + '/calendar.html#music', 'The parts we sing every week')}</p>"
+                 + heading("New here?")
+                 + f"<p>You are welcome. Read {link(SITE + '/questions.html', 'what to expect at a Divine Liturgy')}.</p>"
                  "<p style='font-size:13px;color:#666'>Music: Metropolitan Cantor Institute. "
                  f"Byzantine Catholic Louisiana &middot; {link(SITE, 'byzantinecatholiclouisiana.com')}</p>")
-    page = ("<!doctype html><html><body style='margin:0;background:#fbf7ee'><table align='center' width='100%' "
+    page = ("<!doctype html><html><head><meta charset='utf-8'></head><body style='margin:0;background:#fbf7ee'>"
+            "<table align='center' width='100%' "
             "style='max-width:620px;font-family:Arial,sans-serif;font-size:16px;line-height:1.5;color:#222'>"
             f"<tr><td style='padding:24px'>{''.join(parts)}</td></tr></table></body></html>")
-    return subject, f"Readings and music for {nice}", page
+    return subject, f"Divine Liturgy on {nice}: times, readings and music", page
 
 
 # ---------------------------------------------------------------- Wix

@@ -41,7 +41,7 @@ class Tests(unittest.TestCase):
 
     def test_compose_outreach_only(self):
         subject, _, page = m.compose("2027-01-17", m.apply_notes(LIT, {}), DAYS)
-        self.assertEqual(subject, "Sunday, January 17: readings and sheet music")
+        self.assertEqual(subject, "Sunday \u00b7 Jan 17: readings and music")
         self.assertIn("Outreach", page)
         self.assertNotIn("St. Nicholas", page)
         self.assertIn("https://bible.usccb.org/bible/1timothy/4#62004009", page)
