@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T05:50-06:00",
+ "generated": "2026-12-28T05:53-06:00",
  "source": {
   "name": "Metropolitan Cantor Institute, Byzantine Catholic Archeparchy of Pittsburgh",
   "calendar": "https://mci.archpitt.org/LiturgicalCalendar2026.html",
@@ -52,63 +52,6 @@
   }
  ],
  "liturgies": [
-  {
-   "community": "st-nicholas",
-   "communityName": "St. Nicholas of Myra",
-   "date": "2026-12-27",
-   "time": "10:00 AM",
-   "place": "St. Nicholas of Myra, 2435 South Carrollton Avenue, New Orleans",
-   "event": "",
-   "musicFor": "2026-12-27",
-   "check": "",
-   "day": "Sunday after Nativity; The Commemoration of the Relatives of the Lord: Saints Joseph, James and David; the Holy Apostle and First Martyr Stephen",
-   "tone": 6,
-   "sheet_music": "https://mci.archpitt.org/sheetmusic/2026/12-27-26_Sunday_DL.pdf",
-   "provisional": false,
-   "music": [
-    {
-     "title": "Troparion of the Resurrection (Tone 6)",
-     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/227SundayTone6Troparion.mp3"
-    },
-    {
-     "title": "Troparion of the Nativity (Tone 4)",
-     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/551NativityTroparion.mp3"
-    },
-    {
-     "title": "Troparion of the Sunday after the Nativity (Tone 2)",
-     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/564SundayAfterNativityTroparion.mp3"
-    },
-    {
-     "title": "Troparion of the holy first martyr Stephen (Tone 4)",
-     "recording": null
-    },
-    {
-     "title": "Kontakion of the Sunday after the Nativity (Tone 3)",
-     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/565SundayAfterNativityKontakion.mp3"
-    },
-    {
-     "title": "Prokeimenon of the Resurrection",
-     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/229SundayTone6Prokeimenon.mp3"
-    },
-    {
-     "title": "Prokeimenon of the Sunday after the Nativity (Tone 4)",
-     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/565SundayAfterNativityKontakion.mp3"
-    },
-    {
-     "title": "Alleluia of the Sunday after the Nativity (Tone 4)",
-     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/566SundayAfterNativityAlleluia.mp3"
-    },
-    {
-     "title": "Communion Hymn for Sunday (“Praise the Lord from the heavens”)",
-     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/077CommunionHymnSundayA.mp3"
-    },
-    {
-     "title": "Communion Hymn for the Relatives of the Lord (Psalm 32:1)",
-     "recording": null
-    }
-   ],
-   "note": ""
-  },
   {
    "community": "st-nicholas",
    "communityName": "St. Nicholas of Myra",
@@ -490,6 +433,96 @@
     {
      "title": "Communion Hymn for Sunday (“Praise the Lord from the heavens”)",
      "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/077CommunionHymnSundayA.mp3"
+    }
+   ],
+   "note": "The sheet music for this day isn't posted yet, so this is the usual music for the day's tone; it may change."
+  },
+  {
+   "community": "acadiana",
+   "communityName": "Byzantine Outreach of Acadiana",
+   "date": "2027-02-28",
+   "time": "5:00 PM",
+   "place": "Grand Coteau Retreat Center, 1st Floor",
+   "event": "February 28: Third Sunday of the Great Fast (Veneration of the Cross)",
+   "musicFor": "2027-02-28",
+   "check": "",
+   "day": "Third Sunday of the Great Fast (Veneration of the Holy Cross)",
+   "tone": 7,
+   "sheet_music": null,
+   "provisional": true,
+   "music": [
+    {
+     "title": "Troparion of the Resurrection (Tone 7)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/232SundayTone7Troparion.mp3"
+    },
+    {
+     "title": "Troparion (Third Sunday of the Great Fast)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/409GreatFastThirdSundayTroparion.mp3"
+    },
+    {
+     "title": "Kontakion (Third Sunday of the Great Fast)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/410GreatFastThirdSundayKontakion.mp3"
+    },
+    {
+     "title": "Prokeimenon of the Resurrection (Tone 7)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/234SundayTone7Prokeimenon.mp3"
+    },
+    {
+     "title": "Alleluia (Third Sunday of the Great Fast)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/411GreatFastThirdSundayAlleluia.mp3"
+    },
+    {
+     "title": "Communion Hymn for Sunday (“Praise the Lord from the heavens”)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/077CommunionHymnSundayA.mp3"
+    },
+    {
+     "title": "Communion Hymn (Third Sunday of the Great Fast)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/412GreatFastThirdSundayCommunionHymn.mp3"
+    }
+   ],
+   "note": "The sheet music for this day isn't posted yet, so this is the usual music for the day's tone; it may change."
+  },
+  {
+   "community": "st-nicholas",
+   "communityName": "St. Nicholas of Myra",
+   "date": "2027-02-28",
+   "time": "10:00 AM",
+   "place": "St. Nicholas of Myra, 2435 South Carrollton Avenue, New Orleans",
+   "event": "",
+   "musicFor": "2027-02-28",
+   "check": "",
+   "day": "Third Sunday of the Great Fast (Veneration of the Holy Cross)",
+   "tone": 7,
+   "sheet_music": null,
+   "provisional": true,
+   "music": [
+    {
+     "title": "Troparion of the Resurrection (Tone 7)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/232SundayTone7Troparion.mp3"
+    },
+    {
+     "title": "Troparion (Third Sunday of the Great Fast)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/409GreatFastThirdSundayTroparion.mp3"
+    },
+    {
+     "title": "Kontakion (Third Sunday of the Great Fast)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/410GreatFastThirdSundayKontakion.mp3"
+    },
+    {
+     "title": "Prokeimenon of the Resurrection (Tone 7)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/234SundayTone7Prokeimenon.mp3"
+    },
+    {
+     "title": "Alleluia (Third Sunday of the Great Fast)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/411GreatFastThirdSundayAlleluia.mp3"
+    },
+    {
+     "title": "Communion Hymn for Sunday (“Praise the Lord from the heavens”)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/077CommunionHymnSundayA.mp3"
+    },
+    {
+     "title": "Communion Hymn (Third Sunday of the Great Fast)",
+     "recording": "https://mci.archpitt.org/recordings/DivineLiturgies/412GreatFastThirdSundayCommunionHymn.mp3"
     }
    ],
    "note": "The sheet music for this day isn't posted yet, so this is the usual music for the day's tone; it may change."
