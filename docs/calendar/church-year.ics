@@ -28,504 +28,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:church-year-20261101@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261102
-SUMMARY:23rd Sunday after Pentecost
-DESCRIPTION:Tone 6\nWe remember: The Holy Unmercenary Wonder-workers Cosmas
-  and Damian\n\nReadings:\nSunday:\nMatins Gospel: Matthew 28:16–20\nEpis
- tle: Ephesians 2:4–10\nGospel: Luke 8:26–39\nThe holy unmercenary wond
- erworkers Cosmas and Damian (also read\; a parish may read one set or both
- ):\nEpistle: 1 Corinthians 12:27–13:8\nGospel: Matthew 10:1\, 5–8\n\nN
- o fast today.\n\nReadings\, saints\, feasts and prayers: https://www.byzan
- tinecatholiclouisiana.com/pray.html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261102@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-SUMMARY:The Holy Martyrs Akindynos\, Pegasius\, Aphthonius\, Elpidiphor\, a
- nd Anempodistus
-DESCRIPTION:Monday of the 24th week after Pentecost\nWe remember: The Holy 
- Martyrs Akindynos\, Pegasius\, Aphthonius\, Elpidiphor\, and Anempodistus\
- n\nReadings:\nOf the day:\nEpistle: 1 Thessalonians 2:20–3:8\nGospel: Lu
- ke 11:29–33\nThe holy martyrs Akindynos\, Pegasius\, Aphthonius\, Elpidi
- phor\, and Anempodistus (also read\; a parish may read one set or both):\n
- Epistle: Ephesians 6:10–17\nGospel: Matthew 10:16–22\n\nNo fast today.
- \n\nReadings\, saints\, feasts and prayers: https://www.byzantinecatholicl
- ouisiana.com/pray.html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261103@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
-SUMMARY:The Holy Martyrs Acepsimas\, the Bishop\; Joseph\, the Priest\; and
-  Aeithalas\, the Deacon
-DESCRIPTION:Tuesday of the 24th week after Pentecost\nWe remember: The Holy
-  Martyrs Acepsimas\, the Bishop\; Joseph\, the Priest\; and Aeithalas\, th
- e Deacon\; The Dedication of the Church of the Holy Great Martyr George in
-  Lydia\, where his precious body is entombed\n\nReadings:\nOf the day:\nEp
- istle: 1 Thessalonians 3:9–13\nGospel: Luke 11:34–41\nThe holy martyrs
-  Acepsimas the bishop\, Joseph the priest\, and Aeithalas the deacon (also
-  read\; a parish may read one set or both):\nEpistle: Ephesians 6:10–17\
- nGospel: Luke 21:12–19\n\nNo fast today.\n\nReadings\, saints\, feasts a
- nd prayers: https://www.byzantinecatholiclouisiana.com/pray.html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261104@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Our Venerable Father Joannicus the Great
-DESCRIPTION:Wednesday of the 24th week after Pentecost\nWe remember: Our Ve
- nerable Father Joannicus the Great\; The Holy Martyr Nicander\, Bishop of 
- Myra\; The Priest Hermas\n\nReadings:\nOf the day:\nEpistle: 1 Thessalonia
- ns 4:1–12\nGospel: Luke 11:42–46\nOur venerable father Joannicus the G
- reat (also read\; a parish may read one set or both):\nEpistle: Galatians 
- 5:22–6:2\nGospel: Matthew 4:25–5:12\n\nBy tradition: Wednesday: many a
- lso abstain from meat.\n\nReadings\, saints\, feasts and prayers: https://
- www.byzantinecatholiclouisiana.com/pray.html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261105@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:The Holy Martyrs Galaction and Episteme
-DESCRIPTION:Thursday of the 24th week after Pentecost\nWe remember: The Hol
- y Martyrs Galaction and Episteme\n\nReadings:\nEpistle: 1 Thessalonians 5:
- 1–8\nGospel: Luke 11:47–12:1\n\nNo fast today.\n\nReadings\, saints\, 
- feasts and prayers: https://www.byzantinecatholiclouisiana.com/pray.html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261106@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261107
-SUMMARY:Our Holy Father Paul the Confessor\, Archbishop of Constantinople
-DESCRIPTION:Friday of the 24th week after Pentecost\nWe remember: Our Holy 
- Father Paul the Confessor\, Archbishop of Constantinople\n\nReadings:\nOf 
- the day:\nEpistle: 1 Thessalonians 5:9–13\, 24–28\nGospel: Luke 12:2
- –12\nOur father Paul the Confessor\, archbishop of Constantinople (also 
- read\; a parish may read one set or both):\nEpistle: Hebrews 8:3–6\nGosp
- el: Luke 12:8–12\n\nAsked of all: No meat\, or another act of penance (F
- riday).\n\nReadings\, saints\, feasts and prayers: https://www.byzantineca
- tholiclouisiana.com/pray.html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261107@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261107
-DTEND;VALUE=DATE:20261108
-SUMMARY:The Holy Thirty-three Martyrs at Melitene
-DESCRIPTION:Saturday of the 24th week after Pentecost\nWe remember: The Hol
- y Thirty-three Martyrs at Melitene\; Our Venerable Father Lazarus\, the Wo
- nder-worker\, who fasted in the hills of Galilee\n\nReadings:\nOf the day:
- \nEpistle: 2 Corinthians 11:1–6\nGospel: Luke 9:1–6\nThe holy thirty-t
- hree martyrs at Melitene (also read\; a parish may read one set or both):\
- nEpistle: Galatians 5:22–6:2\nGospel: Matthew 4:25–5:12\n\nNo fast tod
- ay.\n\nReadings\, saints\, feasts and prayers: https://www.byzantinecathol
- iclouisiana.com/pray.html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261108@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:24th Sunday after Pentecost
-DESCRIPTION:Tone 7\nWe remember: The Synaxis of the Holy Archangel Michael 
- and All Angelic Powers\n\nReadings:\nSunday:\nMatins Gospel: Mark 16:1–8
- \nEpistle: Ephesians 2:14–22\nGospel: Luke 8:41–56\nSynaxis of the Arc
- hangel Michael (also read\; a parish may read one set or both):\nVespers r
- eading: Joshua 5:13–15\nVespers reading: Judges 6:2\, 7\, 11–24\nVespe
- rs reading: Isaiah 14:7–20\nMatins Gospel: Matthew 13:24–30\, 36b–43
- \nEpistle: Hebrews 2:2–10\nGospel: Luke 10:16–21\n\nNo fast today.\n\n
- Readings\, saints\, feasts and prayers: https://www.byzantinecatholiclouis
- iana.com/pray.html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261109@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261109
-DTEND;VALUE=DATE:20261110
-SUMMARY:Our Venerable Mother Matrona
-DESCRIPTION:Monday of the 25th week after Pentecost\nWe remember: Our Vener
- able Mother Matrona\; The Venerable Theoctista of Lesbos\n\nReadings:\nEpi
- stle: 2 Thessalonians 1:1–10\nGospel: Luke 12:13–15\, 22b–31\n\nNo f
- ast today.\n\nReadings\, saints\, feasts and prayers: https://www.byzantin
- ecatholiclouisiana.com/pray.html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261110@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-SUMMARY:The Holy Apostles Erastus\, Olympas\, Rhodion\, and their Companion
- s
-DESCRIPTION:Tuesday of the 25th week after Pentecost\nWe remember: The Holy
-  Apostles Erastus\, Olympas\, Rhodion\, and their Companions\n\nReadings:\
- nEpistle: 2 Thessalonians 1:10b–2:2\nGospel: Luke 12:42–48\n\nNo fast 
- today.\n\nReadings\, saints\, feasts and prayers: https://www.byzantinecat
- holiclouisiana.com/pray.html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261111@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261111
-DTEND;VALUE=DATE:20261112
-SUMMARY:The Holy Martyrs Menas\, Victor\, and Vincent
-DESCRIPTION:Wednesday of the 25th week after Pentecost\nWe remember: The Ho
- ly Martyrs Menas\, Victor\, and Vincent\; The Holy Martyr Stephanis\; Our 
- Venerable Father and Confessor Theodore the Studite\n\nReadings:\nOf the d
- ay:\nEpistle: 2 Thessalonians 2:1–12\nGospel: Luke 12:48b–59\nThe holy
-  martyrs Menas\, Victor\, and Vincent (also read\; a parish may read one s
- et or both):\nEpistle: Ephesians 6:10–17\nGospel: Matthew 10:32–33\, 1
- 0:37–38\, 19:27–30\n\nBy tradition: Wednesday: many also abstain from 
- meat.\n\nReadings\, saints\, feasts and prayers: https://www.byzantinecath
- oliclouisiana.com/pray.html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261112@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261113
-SUMMARY:The Holy Martyr Josaphat\, Archbishop of Polotsk
-DESCRIPTION:Thursday of the 25th week after Pentecost\nWe remember: The Hol
- y Martyr Josaphat\, Archbishop of Polotsk\n\nReadings:\nOf the day:\nEpist
- le: 2 Thessalonians 2:13–3:5\nGospel: Luke 13:1–9\nThe holy martyr Jos
- aphat\, bishop of Polotsk (also read\; a parish may read one set or both):
- \nEpistle: Hebrews 4:14–5:10\nGospel: John 10:9–16\n\nNo fast today.\n
- \nReadings\, saints\, feasts and prayers: https://www.byzantinecatholiclou
- isiana.com/pray.html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261113@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:Our Holy Father John Chrysostom\, Archbishop of Constantinople
-DESCRIPTION:Friday of the 25th week after Pentecost\nWe remember: Our Holy 
- Father John Chrysostom\, Archbishop of Constantinople\n\nReadings:\nOf the
-  day:\nEpistle: 2 Thessalonians 3:6–18\nGospel: Luke 13:31–35\nOur hol
- y father John Chrysostom\, archbishop of Constantinople (also read\; a par
- ish may read one set or both):\nEpistle: Hebrews 7:26–8:2\nGospel: John 
- 10:9–16\n\nAsked of all: No meat\, or another act of penance (Friday).\n
- \nReadings\, saints\, feasts and prayers: https://www.byzantinecatholiclou
- isiana.com/pray.html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261114@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261115
-SUMMARY:The Holy and Illustrious Apostle Philip
-DESCRIPTION:Saturday of the 25th week after Pentecost\nWe remember: The Hol
- y and Illustrious Apostle Philip\n\nReadings:\nOf the day:\nEpistle: Galat
- ians 1:3–10\nGospel: Luke 9:37–43a\nThe holy and illustrious apostle P
- hilip (also read\; a parish may read one set or both):\nEpistle: 1 Corinth
- ians 4:9–16\nGospel: John 1:43–51\n\nNo fast today.\n\nReadings\, sain
- ts\, feasts and prayers: https://www.byzantinecatholiclouisiana.com/pray.h
- tml
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261115@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261115
-DTEND;VALUE=DATE:20261116
-SUMMARY:25th Sunday after Pentecost
-DESCRIPTION:Tone 8\nWe remember: The Holy Martyrs and Confessors Gurias\, S
- amonas\, and Habib\n\nReadings:\nSunday:\nMatins Gospel: Mark 16:9–20\nE
- pistle: Ephesians 4:1–6\nGospel: Luke 10:25–37\nThe holy martyrs and c
- onfessors Gurias\, Samonas\, and Habib (also read\; a parish may read one 
- set or both):\nEpistle: Ephesians 6:10–17\nGospel: Luke 12:8–12\n\nBy 
- tradition: Nativity Fast: a lighter day\; wine and oil are allowed.\n\nRea
- dings\, saints\, feasts and prayers: https://www.byzantinecatholiclouisian
- a.com/pray.html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261116@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261117
-SUMMARY:The Holy Apostle and Evangelist Matthew
-DESCRIPTION:Monday of the 26th week after Pentecost\nWe remember: The Holy 
- Apostle and Evangelist Matthew\n\nReadings:\nOf the day:\nEpistle: 1 Timot
- hy 1:1–7\nGospel: Luke 14:1\, 12–15\nThe holy apostle and evangelist M
- athew (also read\; a parish may read one set or both):\nEpistle: 1 Corinth
- ians 4:9–16\nGospel: Matthew 9:9–13\n\nBy tradition: Nativity Fast: st
- rict abstinence today.\n\nReadings\, saints\, feasts and prayers: https://
- www.byzantinecatholiclouisiana.com/pray.html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261117@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
-SUMMARY:Our Holy Father Gregory the Wonder-worker\, Bishop of Neocaesarea
-DESCRIPTION:Tuesday of the 26th week after Pentecost\nWe remember: Our Holy
-  Father Gregory the Wonder-worker\, Bishop of Neocaesarea\n\nReadings:\nOf
-  the day:\nEpistle: 1 Timothy 1:8–14\nGospel: Luke 14:25–35\nOur holy 
- father Gregory the Wonder-worker\, bishop of Neocaesarea (also read\; a pa
- rish may read one set or both):\nEpistle: 1 Corinthians 12:7–11\nGospel:
-  Matthew 10:1\, 5–8\n\nBy tradition: Nativity Fast: a lighter day\; wine
-  and oil are allowed.\n\nReadings\, saints\, feasts and prayers: https://w
- ww.byzantinecatholiclouisiana.com/pray.html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261118@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
-SUMMARY:The Holy Martyrs Plato and Romanus
-DESCRIPTION:Wednesday of the 26th week after Pentecost\nWe remember: The Ho
- ly Martyrs Plato and Romanus\n\nReadings:\nEpistle: 1 Timothy 1:18–20\; 
- 2:8–15\nGospel: Luke 15:1–10\n\nBy tradition: Nativity Fast: strict ab
- stinence today.\n\nReadings\, saints\, feasts and prayers: https://www.byz
- antinecatholiclouisiana.com/pray.html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261119@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:The Holy Prophet Obadiah
-DESCRIPTION:Thursday of the 26th week after Pentecost\nWe remember: The Hol
- y Prophet Obadiah\; The Holy Martyr Barlaam\n\nReadings:\nOf the day:\nEpi
- stle: 1 Timothy 3:1–13\nGospel: Luke 16:1–9\nThe holy prophet Obadiah 
- (also read\; a parish may read one set or both):\nEpistle: Colossians 1:12
- –18\nGospel: John 15:17–16:2\n\nBy tradition: Nativity Fast: a lighter
-  day\; wine and oil are allowed.\n\nReadings\, saints\, feasts and prayers
- : https://www.byzantinecatholiclouisiana.com/pray.html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261120@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Pre-festive Day of the Entrance
-DESCRIPTION:Friday of the 26th week after Pentecost\nWe remember: Pre-festi
- ve Day of the Entrance\; Our Venerable Father Gregory the Decapolite\; Our
-  Holy Father Proclus\, Archbishop of Constantinople\n\nReadings:\nEpistle:
-  1 Timothy 4:4–8\, 16\nGospel: Luke 16:15–18\; 17:1–4\n\nAsked of al
- l: No meat\, or another act of penance (Friday).\nBy tradition: Nativity F
- ast: strict abstinence today.\n\nReadings\, saints\, feasts and prayers: h
- ttps://www.byzantinecatholiclouisiana.com/pray.html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261121@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
-SUMMARY:Entry of the All-Holy Theotokos
-DESCRIPTION:Saturday of the 26th week after Pentecost\nWe remember: The Ent
- rance of the Theotokos and Ever-Virgin Mary into the Temple\n\nReadings:\n
- Vespers reading: Exodus 40:1–5\, 9–10\, 16\, 34–35\nVespers reading:
-  1 Kings 7:51\; 8:1\, 3–7\, 9–11\nVespers reading: Ezekiel 43:27–44:
- 4a\nMatins Gospel: Luke 1:39–49\, 56\nEpistle: Hebrews 9:1–7\nGospel: 
- Luke 10:38–42\; 11:27–28\n\nBy tradition: Nativity Fast: a lighter day
- \; wine and oil are allowed.\n\nReadings\, saints\, feasts and prayers: ht
- tps://www.byzantinecatholiclouisiana.com/pray.html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261122@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
-SUMMARY:26th Sunday after Pentecost
-DESCRIPTION:Tone 1\nWe remember: Post-festive Day of the Entrance\; The Hol
- y Apostle Philemon and his Companions\n\nReadings:\nSunday:\nMatins Gospel
- : Luke 24:1–12\nEpistle: Ephesians 5:8b–19\nGospel: Luke 12:16–21\nT
- he Holy Apostle Philemon and his Companions (also read\; a parish may read
-  one set or both):\nEpistle: Philemon 1:25\nGospel: Luke 10:1–15\n\nBy t
- radition: Nativity Fast: a lighter day\; wine and oil are allowed.\n\nRead
- ings\, saints\, feasts and prayers: https://www.byzantinecatholiclouisiana
- .com/pray.html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261123@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Post-festive Day of the Entrance
-DESCRIPTION:Monday of the 27th week after Pentecost\nWe remember: Post-fest
- ive Day of the Entrance\; Our Holy Fathers Amphilochius\, Bishop of Iconiu
- m and Gregory\, Bishop of Agrigento\n\nReadings:\nOf the day:\nEpistle: 1 
- Timothy 5:1–10\nGospel: Luke 17:20–25\nOur Holy Fathers Amphilochius\,
-  Bishop of Iconium (395) and Gregory\, Bishop of Agrigento (also read\; a 
- parish may read one set or both):\nEpistle: Hebrews 13:7–16\nGospel: Mat
- thew 24:42–47\n\nBy tradition: Nativity Fast: strict abstinence today.\n
- \nReadings\, saints\, feasts and prayers: https://www.byzantinecatholiclou
- isiana.com/pray.html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261124@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Post-festive Day of the Entrance
-DESCRIPTION:Tuesday of the 27th week after Pentecost\nWe remember: Post-fes
- tive Day of the Entrance\; The Holy Great Martyr Catherine\; The Holy Grea
- t Martyr Mercury\n\nReadings:\nOf the day:\nEpistle: 1 Timothy 5:11–21\n
- Gospel: Luke 17:26–37\nThe Holy Great Martyr Catherine (also read\; a pa
- rish may read one set or both):\nEpistle: Ephesians 6:10–17\nGospel: Luk
- e 21:12–19\n\nBy tradition: Nativity Fast: a lighter day\; wine and oil 
- are allowed.\n\nReadings\, saints\, feasts and prayers: https://www.byzant
- inecatholiclouisiana.com/pray.html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261125@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Leave-taking of the Entrance
-DESCRIPTION:Wednesday of the 27th week after Pentecost\nWe remember: Leave-
- taking of the Entrance\; Our Holy Fathers and Martyrs Clement\, Pope of Ro
- me and Peter\, Bishop of Alexandria\n\nReadings:\nOf the day:\nEpistle: 1 
- Timothy 5:22–6:11a\nGospel: Luke 18:15–17\, 26–30\nFeast (also read\
- ; a parish may read one set or both):\nEpistle: Hebrews 9:1–7\nGospel: L
- uke 10:38–42\, 11:27–28\nSaints (also read\; a parish may read one set
-  or both):\nEpistle: Philippians 3:20–4:3\nGospel: Matthew 5:14–19\n\n
- By tradition: Nativity Fast: strict abstinence today.\n\nReadings\, saints
- \, feasts and prayers: https://www.byzantinecatholiclouisiana.com/pray.htm
- l
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261126@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:Our Venerable Father Alypius the Stylite
-DESCRIPTION:Thursday of the 27th week after Pentecost\nWe remember: Our Ven
- erable Father Alypius the Stylite\; The Commemoration of the Dedication of
-  the Church of the Holy Great Martyr George in Kiev\n\nReadings:\nOf the d
- ay:\nEpistle: 1 Timothy 6:17–21\nGospel: Luke 18:31–34\nOur venerable 
- father Alypius the Stylite (also read\; a parish may read one set or both)
- :\nEpistle: 2 Timothy 2:1–10\nGospel: John 15:17–16:2\n\nBy tradition:
-  Nativity Fast: a lighter day\; wine and oil are allowed.\n\nReadings\, sa
- ints\, feasts and prayers: https://www.byzantinecatholiclouisiana.com/pray
- .html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261127@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:The Holy Martyr James the Persian
-DESCRIPTION:Friday of the 27th week after Pentecost\nWe remember: The Holy 
- Martyr James the Persian\; Our Venerable Father Palladius\n\nReadings:\nOf
-  the day:\nEpistle: 2 Timothy 1:1–2\, 8–18\nGospel: Luke 19:12–28\nT
- he holy martyr James the Persian (also read\; a parish may read one set or
-  both):\nEpistle: Ephesians 6:10–17\nGospel: John 15:1–7\n\nAsked of a
- ll: No meat\, or another act of penance (Friday).\nBy tradition: Nativity 
- Fast: strict abstinence today.\n\nReadings\, saints\, feasts and prayers: 
- https://www.byzantinecatholiclouisiana.com/pray.html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261128@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:The Holy Venerable Martyr Stephen the Younger
-DESCRIPTION:Saturday of the 27th week after Pentecost\nWe remember: The Hol
- y Venerable Martyr Stephen the Younger\; The Holy Martyr Irenarchus\n\nRea
- dings:\nEpistle: Galatians 5:22–6:2\nGospel: Luke 10:19–21\n\nBy tradi
- tion: Nativity Fast: a lighter day\; wine and oil are allowed.\n\nReadings
- \, saints\, feasts and prayers: https://www.byzantinecatholiclouisiana.com
- /pray.html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261129@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:27th Sunday after Pentecost
-DESCRIPTION:Tone 2\nWe remember: The Holy Martyr Paramon\; The Holy Martyr 
- Philemon\; Our Venerable Father Acacius\, mentioned in “The Ladder.”\n
- \nReadings:\nSunday:\nMatins Gospel: Luke 24:12–35\nEpistle: Ephesians 6
- :10–17\nGospel: Luke 13:10–17\nThe holy martyr Paramon (also read\; a 
- parish may read one set or both):\nEpistle: Ephesians 6:10–17\nGospel: L
- uke 21:12–19\n\nBy tradition: Nativity Fast: a lighter day\; wine and oi
- l are allowed.\n\nReadings\, saints\, feasts and prayers: https://www.byza
- ntinecatholiclouisiana.com/pray.html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:church-year-20261130@byzantinecatholiclouisiana.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:The Holy and Glorious Apostle Andrew the First-called
-DESCRIPTION:Monday of the 28th week after Pentecost\nWe remember: The Holy 
- and Glorious Apostle Andrew the First-called\n\nReadings:\nOf the day:\nEp
- istle: 2 Timothy 2:20–26\nGospel: Luke 19:37–44\nThe holy and glorious
-  apostle Andrew\, the First-Called (also read\; a parish may read one set 
- or both):\nEpistle: 1 Corinthians 4:9–16\nGospel: John 1:35–51\n\nBy t
- radition: Nativity Fast: strict abstinence today.\n\nReadings\, saints\, f
- easts and prayers: https://www.byzantinecatholiclouisiana.com/pray.html
-URL:https://www.byzantinecatholiclouisiana.com/pray.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:church-year-20261201@byzantinecatholiclouisiana.com
 DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20261201
@@ -6793,6 +6295,514 @@ DESCRIPTION:Friday of the 33rd week after Pentecost\nWe remember: Leave-tak
  ings with your parish bulletin.\n\nNo fasting today: it’s the Christmas 
  season.\n\nReadings\, saints\, feasts and prayers: https://www.byzantineca
  tholiclouisiana.com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280101@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:Saturday before Theophany
+DESCRIPTION:We remember: The Circumcision of Our Lord\, God and Savior Jesu
+ s Christ\; Our Holy Father Basil the Great\, Archbishop of Caesarea in Cap
+ padocia\n\nReadings:\nSaturday before Theophany:\nEpistle: 1 Timothy 3:14
+ –4:5\nGospel: Matthew 3:1–11\nCircumcision of the Lord (in place of th
+ e day’s readings):\nVespers reading: Genesis 17:1–7\, 9–12\, 14\nVes
+ pers reading: Proverbs 8:22–30\nVespers reading: Proverbs 10:31–11:12\
+ nMatins Gospel: John 10:9–16\nEpistle: Colossians 2:8–12\nGospel: Luke
+  2:20–21\, 40–52\nSt Basil the Great (in place of the day’s readings
+ ):\nEpistle: Hebrews 7:26–8:2\nGospel: Luke 6:17–23a\nPlease confirm t
+ he readings with your parish bulletin.\n\nNo fasting today: it’s the Chr
+ istmas season.\n\nReadings\, saints\, feasts and prayers: https://www.byza
+ ntinecatholiclouisiana.com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280102@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280102
+DTEND;VALUE=DATE:20280103
+SUMMARY:Sunday before Theophany
+DESCRIPTION:Tone 8\nWe remember: Pre-festive Day of the Theophany\; Our Hol
+ y Father Sylvester\, Pope of Rome\n\nReadings:\nMatins Gospel: John 21:15
+ –25\nEpistle: 2 Timothy 4:5–8\nGospel: Mark 1:1–8\n\nNo fasting toda
+ y: it’s the Christmas season.\n\nReadings\, saints\, feasts and prayers:
+  https://www.byzantinecatholiclouisiana.com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280103@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280103
+DTEND;VALUE=DATE:20280104
+SUMMARY:Pre-festive Day of the Theophany
+DESCRIPTION:Monday of the 34th week after Pentecost\nWe remember: Pre-festi
+ ve Day of the Theophany\; The Holy Prophet Malachi\; The Holy Martyr Gordi
+ us\n\nReadings:\nEpistle: Hebrews 3:5–11\, 17–19\nGospel: Luke 20:27
+ –44\nPlease confirm the readings with your parish bulletin.\n\nNo fastin
+ g today: it’s the Christmas season.\n\nReadings\, saints\, feasts and pr
+ ayers: https://www.byzantinecatholiclouisiana.com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280104@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
+SUMMARY:Pre-festive Day of the Theophany
+DESCRIPTION:Tuesday of the 34th week after Pentecost\nWe remember: Pre-fest
+ ive Day of the Theophany\; The Synaxis of the Holy Seventy Apostles\; Our 
+ Venerable Father Theoctist\, Hegumen at Cuomo in Sicily\n\nReadings:\nOf t
+ he day:\nEpistle: Hebrews 4:1–13\nGospel: Luke 21:12–19\nThe Synaxis o
+ f the Holy Seventy Apostles (also read\; a parish may read one set or both
+ ):\nEpistle: Romans 8:8–14\nGospel: Luke 10:1–15\nPlease confirm the r
+ eadings with your parish bulletin.\n\nNo fasting today: it’s the Christm
+ as season.\n\nReadings\, saints\, feasts and prayers: https://www.byzantin
+ ecatholiclouisiana.com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280105@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280105
+DTEND;VALUE=DATE:20280106
+SUMMARY:Vigil of the Theophany · fast and abstinence
+DESCRIPTION:Wednesday of the 34th week after Pentecost\nWe remember: Vigil 
+ of the Theophany\; The Holy Martyrs Theopempt and Theona\; Our Venerable M
+ other Syncletica\; The Holy Prophet Micah\n\nReadings:\nEve of Theophany o
+ f the Lord: Royal Hours:\nFirst Hour reading: Isaiah 35:1–10\nFirst Hour
+  Epistle: Acts 13:25–33a\nFirst Hour Gospel: Matthew 3:1–11\nThird Hou
+ r reading: Isaiah 1:16–20\nThird Hour Epistle: Acts 19:1–8\nThird Hour
+  Gospel: Mark 1:1–8\nSixth Hour reading: Isaiah 12:3–6\nSixth Hour Epi
+ stle: Romans 6:3–11\nSixth Hour Gospel: Mark 1:9–15\nNinth Hour readin
+ g: Isaiah 49:8–15\nNinth Hour Epistle: Titus 2:11–14\; 3:4–7\nNinth 
+ Hour Gospel: Matthew 3:13–17\nEve of Theophany of the Lord: Vesperal Lit
+ urgy (in place of the day’s readings):\nVespers reading: Genesis 1:1–1
+ 3\nVespers reading: Exodus 14:15–18\, 21–23\, 27–29a\nVespers readin
+ g: Exodus 15:22–16:1a\nVespers reading: Joshua 3:7–8\, 15–17\nVesper
+ s reading: 2 Kings 2:6–14\nVespers reading: 2 Kings 5:9–14\nVespers re
+ ading: Isaiah 1:16–20\nVespers reading: Genesis 32:1–10a\nVespers read
+ ing: Exodus 2:5–10\nVespers reading: Judges 6:36–40\nVespers reading: 
+ 1 Kings 18:30–39\nVespers reading: 2 Kings 2:19–22\nVespers reading: I
+ saiah 49:8–15\nEpistle: 1 Corinthians 9:19–27\nGospel: Luke 3:1–18\n
+ \nA day of fast and abstinence: the eve of the Theophany.\nBy tradition: W
+ ednesday: many also abstain from meat.\n\nReadings\, saints\, feasts and p
+ rayers: https://www.byzantinecatholiclouisiana.com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280106@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280106
+DTEND;VALUE=DATE:20280107
+SUMMARY:Theophany: Baptism of the Lord
+DESCRIPTION:Thursday of the 34th week after Pentecost\nWe remember: The The
+ ophany of Our Lord\, God and Savior Jesus Christ\n\nReadings:\nMatins Gosp
+ el: Mark 1:9–11\nEpistle: Titus 2:11–14\; 3:4–7\nGospel: Matthew 3:1
+ 3–17\n\nNo fast today.\n\nReadings\, saints\, feasts and prayers: https:
+ //www.byzantinecatholiclouisiana.com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280107@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280107
+DTEND;VALUE=DATE:20280108
+SUMMARY:The Synaxis of the Holy Prophet\, Forerunner and Baptist John
+DESCRIPTION:Friday of the 34th week after Pentecost\nWe remember: The Synax
+ is of the Holy Prophet\, Forerunner and Baptist John\n\nReadings:\nOf the 
+ day:\nEpistle: Hebrews 7:18–25\nGospel: Luke 21:37–22:8\nThe Synaxis o
+ f the Holy Prophet\, Forerunner and Baptist John (also read\; a parish may
+  read one set or both):\nEpistle: Acts 19:1–8\nGospel: John 1:29–34\nP
+ lease confirm the readings with your parish bulletin.\n\nAsked of all: No 
+ meat\, or another act of penance (Friday).\n\nReadings\, saints\, feasts a
+ nd prayers: https://www.byzantinecatholiclouisiana.com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280108@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280108
+DTEND;VALUE=DATE:20280109
+SUMMARY:Saturday after Theophany
+DESCRIPTION:We remember: Post-festive Day of the Theophany\; Our Venerable 
+ Father George the Chozebite\; Our Venerable Mother Dominica\; Our Holy Fat
+ her and Confessor Emilian\n\nReadings:\nEpistle: Ephesians 6:10–17\nGosp
+ el: Matthew 4:1–11\n\nNo fast today.\n\nReadings\, saints\, feasts and p
+ rayers: https://www.byzantinecatholiclouisiana.com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280109@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280109
+DTEND;VALUE=DATE:20280110
+SUMMARY:Sunday after Theophany
+DESCRIPTION:Tone 1\nWe remember: Post-festive Day of the Theophany\; The Ho
+ ly Martyr Polyeuct\n\nReadings:\nMatins Gospel: Matthew 28:16–20\nEpistl
+ e: Ephesians 4:7–13\nGospel: Matthew 4:12–17\n\nNo fast today.\n\nRead
+ ings\, saints\, feasts and prayers: https://www.byzantinecatholiclouisiana
+ .com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280110@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280110
+DTEND;VALUE=DATE:20280111
+SUMMARY:Post-festive Day of the Theophany
+DESCRIPTION:Monday of the 35th week after Pentecost\nWe remember: Post-fest
+ ive Day of the Theophany\; Our Holy Father Gregory of Nyssa\; The Venerabl
+ e Dometian\, Bishop of Melitene\; Our Venerable Father Marcion\, Priest an
+ d Econome of the Great Church\n\nReadings:\nOf the day:\nEpistle: Hebrews 
+ 8:7–13\nGospel: Mark 8:11–21\nOur Holy Father Gregory of Nyssa (also r
+ ead\; a parish may read one set or both):\nEpistle: 1 Corinthians 12:7–1
+ 1\nGospel: Matthew 10:1\, 5–8\n\nNo fast today.\n\nReadings\, saints\, f
+ easts and prayers: https://www.byzantinecatholiclouisiana.com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280111@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280111
+DTEND;VALUE=DATE:20280112
+SUMMARY:Post-festive Day of the Theophany
+DESCRIPTION:Tuesday of the 35th week after Pentecost\nWe remember: Post-fes
+ tive Day of the Theophany\; Our Venerable Father Theodosius\, Founder of t
+ he common life\n\nReadings:\nOf the day:\nEpistle: Hebrews 9:8–10\, 15
+ –23\nGospel: Mark 8:22–26\nOur Venerable Father Theodosius\, Founder o
+ f the common life (also read\; a parish may read one set or both):\nEpistl
+ e: 2 Corinthians 4:6–15\nGospel: Matthew 11:27–30\n\nNo fast today.\n\
+ nReadings\, saints\, feasts and prayers: https://www.byzantinecatholicloui
+ siana.com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280112@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280112
+DTEND;VALUE=DATE:20280113
+SUMMARY:Post-festive Day of the Theophany
+DESCRIPTION:Wednesday of the 35th week after Pentecost\nWe remember: Post-f
+ estive Day of the Theophany\; The Holy Martyr Tatiana\n\nReadings:\nEpistl
+ e: Hebrews 10:1–18\nGospel: Mark 8:30–34\n\nBy tradition: Wednesday: m
+ any also abstain from meat.\n\nReadings\, saints\, feasts and prayers: htt
+ ps://www.byzantinecatholiclouisiana.com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280113@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280113
+DTEND;VALUE=DATE:20280114
+SUMMARY:Post-festive Day of the Theophany
+DESCRIPTION:Thursday of the 35th week after Pentecost\nWe remember: Post-fe
+ stive Day of the Theophany\; The Holy Martyrs Hermylaus and Stratonicus\n\
+ nReadings:\nOf the day:\nEpistle: Hebrews 10:35–11:7\nGospel: Mark 9:10
+ –16\nThe Holy Martyrs Hermylaus and Stratonicus (also read\; a parish ma
+ y read one set or both):\nEpistle: Romans 8:28–39\nGospel: Luke 6:17–2
+ 3\n\nNo fast today.\n\nReadings\, saints\, feasts and prayers: https://www
+ .byzantinecatholiclouisiana.com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280114@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280114
+DTEND;VALUE=DATE:20280115
+SUMMARY:Leave-taking of the Theophany
+DESCRIPTION:Friday of the 35th week after Pentecost\nWe remember: Leave-tak
+ ing of the Theophany\; Our Venerable Fathers martyred by the Arabs in Sina
+ i and Raitho\n\nReadings:\nEpistle: Hebrews 11:8\, 11–16\nGospel: Mark 9
+ :33–41\n\nAsked of all: No meat\, or another act of penance (Friday).\n\
+ nReadings\, saints\, feasts and prayers: https://www.byzantinecatholicloui
+ siana.com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280115@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280115
+DTEND;VALUE=DATE:20280116
+SUMMARY:Our Venerable Fathers Paul of Thebes and John the Hut-dweller
+DESCRIPTION:Saturday of the 35th week after Pentecost\nWe remember: Our Ven
+ erable Fathers Paul of Thebes and John the Hut-dweller\n\nReadings:\nOf th
+ e day:\nEpistle: Colossians 1:3–6\nGospel: Luke 16:10–15\nOur venerabl
+ e fathers Paul of Thebes and John the Hut-dweller (Calibytes) (also read\;
+  a parish may read one set or both):\nEpistle: Galatians 5:22–6:2\nGospe
+ l: Matthew 11:27–30\n\nNo fast today.\n\nReadings\, saints\, feasts and 
+ prayers: https://www.byzantinecatholiclouisiana.com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280116@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280116
+DTEND;VALUE=DATE:20280117
+SUMMARY:35th Sunday after Pentecost
+DESCRIPTION:Tone 2\nWe remember: The Veneration of the Chains of the Holy A
+ postle Peter\n\nReadings:\nSunday:\nMatins Gospel: Mark 16:1–8\nEpistle:
+  1 Timothy 1:15–17\nGospel: Luke 18:35–43\nThe Veneration of the Chain
+ s of the holy\, glorious\, and illustrious apostle Peter (also read\; a pa
+ rish may read one set or both):\nEpistle: Acts 12:1–11\nGospel: John 21:
+ 15–25\n\nNo fast today.\n\nReadings\, saints\, feasts and prayers: https
+ ://www.byzantinecatholiclouisiana.com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280117@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280117
+DTEND;VALUE=DATE:20280118
+SUMMARY:Our Venerable Father Anthony the Great
+DESCRIPTION:Monday of the 36th week after Pentecost\nWe remember: Our Vener
+ able Father Anthony the Great\n\nReadings:\nOf the day:\nEpistle: Hebrews 
+ 11:17–23\, 27–31\nGospel: Mark 9:42–10:1\nOur venerable father Antho
+ ny the Great (also read\; a parish may read one set or both):\nEpistle: He
+ brews 13:17–21\nGospel: Luke 6:17–23\n\nNo fast today.\n\nReadings\, s
+ aints\, feasts and prayers: https://www.byzantinecatholiclouisiana.com/pra
+ y.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280118@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280118
+DTEND;VALUE=DATE:20280119
+SUMMARY:Our Holy Fathers Athanasius and Cyril of Alexandria
+DESCRIPTION:Tuesday of the 36th week after Pentecost\nWe remember: Our Holy
+  Fathers Athanasius and Cyril of Alexandria\n\nReadings:\nOf the day:\nEpi
+ stle: Hebrews 12:25\, 26\, 13:22–25\nGospel: Mark 10:2–12\nOur holy fa
+ thers Athanasius and Cyril of Alexandria\, archbishops of that city (also 
+ read\; a parish may read one set or both):\nEpistle: Hebrews 13:7–16\nGo
+ spel: Matthew 5:14–19\n\nNo fast today.\n\nReadings\, saints\, feasts an
+ d prayers: https://www.byzantinecatholiclouisiana.com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280119@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:Our Venerable Father Macarius of Egypt
+DESCRIPTION:Wednesday of the 36th week after Pentecost\nWe remember: Our Ve
+ nerable Father Macarius of Egypt\n\nReadings:\nOf the day:\nEpistle: James
+  1:1–18\nGospel: Mark 10:11b–16\nOur venerable father Macarius of Egyp
+ t (also read\; a parish may read one set or both):\nEpistle: Galatians 5:2
+ 2–6:2\nGospel: Matthew 11:27–30\n\nBy tradition: Wednesday: many also 
+ abstain from meat.\n\nReadings\, saints\, feasts and prayers: https://www.
+ byzantinecatholiclouisiana.com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280120@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280120
+DTEND;VALUE=DATE:20280121
+SUMMARY:Our Venerable and God-bearing Father Euthymius the Great
+DESCRIPTION:Thursday of the 36th week after Pentecost\nWe remember: Our Ven
+ erable and God-bearing Father Euthymius the Great\n\nReadings:\nOf the day
+ :\nEpistle: James 1:19–27\nGospel: Mark 10:17–27\nOur venerable and Go
+ d-bearing father Euthymius the Great (also read\; a parish may read one se
+ t or both):\nEpistle: Hebrews 13:17–21\nGospel: Luke 6:17–23\n\nNo fas
+ t today.\n\nReadings\, saints\, feasts and prayers: https://www.byzantinec
+ atholiclouisiana.com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280121@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280121
+DTEND;VALUE=DATE:20280122
+SUMMARY:Our Venerable Father Maximus the Confessor
+DESCRIPTION:Friday of the 36th week after Pentecost\nWe remember: Our Vener
+ able Father Maximus the Confessor\; The Holy Martyr Neophyte\; The Holy Ma
+ rtyrs Eugene\, Candidus\, Valerian\, and Aquila\n\nReadings:\nOf the day:\
+ nEpistle: James 2:1–13\nGospel: Mark 10:23b–32a\nOur venerable father 
+ Maximus the Confessor (also read\; a parish may read one set or both):\nEp
+ istle: Hebrews 11:33–40\nGospel: Luke 12:8–12\n\nAsked of all: No meat
+ \, or another act of penance (Friday).\n\nReadings\, saints\, feasts and p
+ rayers: https://www.byzantinecatholiclouisiana.com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280122@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280122
+DTEND;VALUE=DATE:20280123
+SUMMARY:The Holy Apostle Timothy
+DESCRIPTION:Saturday of the 36th week after Pentecost\nWe remember: The Hol
+ y Apostle Timothy\; The Holy Venerable-Martyr Anastasius the Persian\n\nRe
+ adings:\nOf the day:\nEpistle: 1 Corinthians 14:20–25\nGospel: Matthew 2
+ 5:1–13\nThe holy apostle Timothy (also read\; a parish may read one set 
+ or both):\nEpistle: 2 Timothy 3:1–9\nGospel: Luke 10:1–15\nPlease conf
+ irm the readings with your parish bulletin.\n\nNo fast today.\n\nReadings\
+ , saints\, feasts and prayers: https://www.byzantinecatholiclouisiana.com/
+ pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280123@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280123
+DTEND;VALUE=DATE:20280124
+SUMMARY:36th Sunday after Pentecost
+DESCRIPTION:Tone 3\nWe remember: The Holy Martyr Clement\, Bishop of Ancyra
+ \; The Holy Martyr Agathangel\n\nReadings:\nSunday:\nMatins Gospel: Mark 1
+ 6:9–20\nEpistle: 2 Corinthians 6:16b–7:1\nGospel: Matthew 15:21–28\n
+ The holy martyr Clement\, bishop of Ancyra (also read\; a parish may read 
+ one set or both):\nEpistle: Hebrews 13:7–16\nGospel: Luke 8:16–21\nPle
+ ase confirm the readings with your parish bulletin.\n\nNo fast today.\n\nR
+ eadings\, saints\, feasts and prayers: https://www.byzantinecatholiclouisi
+ ana.com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280124@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280124
+DTEND;VALUE=DATE:20280125
+SUMMARY:Our Venerable Mother Xenia of Rome
+DESCRIPTION:Monday of the 37th week after Pentecost\nWe remember: Our Vener
+ able Mother Xenia of Rome\n\nReadings:\nEpistle: James 2:14–26\nGospel: 
+ Mark 10:46–52\n\nNo fast today.\n\nReadings\, saints\, feasts and prayer
+ s: https://www.byzantinecatholiclouisiana.com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280125@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280125
+DTEND;VALUE=DATE:20280126
+SUMMARY:Our Holy Father Gregory the Theologian\, Archbishop of Constantinop
+ le
+DESCRIPTION:Tuesday of the 37th week after Pentecost\nWe remember: Our Holy
+  Father Gregory the Theologian\, Archbishop of Constantinople\n\nReadings:
+ \nOf the day:\nEpistle: James 3:1–10\nGospel: Mark 11:11–23\nOur holy 
+ father Gregory the Theologian (also read\; a parish may read one set or bo
+ th):\nEpistle: 1 Corinthians 12:7–11\nGospel: John 10:9–16\n\nNo fast 
+ today.\n\nReadings\, saints\, feasts and prayers: https://www.byzantinecat
+ holiclouisiana.com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280126@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:Our Venerable Father Xenophon and his Wife Mary
+DESCRIPTION:Wednesday of the 37th week after Pentecost\nWe remember: Our Ve
+ nerable Father Xenophon and his Wife Mary\n\nReadings:\nEpistle: James 3:1
+ 1–4:6\nGospel: Mark 11:22b–26\n\nBy tradition: Wednesday: many also ab
+ stain from meat.\n\nReadings\, saints\, feasts and prayers: https://www.by
+ zantinecatholiclouisiana.com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280127@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280127
+DTEND;VALUE=DATE:20280128
+SUMMARY:The Translation of the Relics of our Holy Father John Chrysostom
+DESCRIPTION:Thursday of the 37th week after Pentecost\nWe remember: The Tra
+ nslation of the Relics of our Holy Father John Chrysostom\n\nReadings:\nOf
+  the day:\nEpistle: James 4:7–5:9\nGospel: Mark 11:27–33\nThe Translat
+ ion of the Relics of our holy father John Chrysostom (also read\; a parish
+  may read one set or both):\nEpistle: Hebrews 7:26–8:2\nGospel: John 10:
+ 9–16\n\nNo fast today.\n\nReadings\, saints\, feasts and prayers: https:
+ //www.byzantinecatholiclouisiana.com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280128@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280128
+DTEND;VALUE=DATE:20280129
+SUMMARY:Our Venerable Father Ephrem the Syrian
+DESCRIPTION:Friday of the 37th week after Pentecost\nWe remember: Our Vener
+ able Father Ephrem the Syrian\n\nReadings:\nOf the day:\nEpistle: 1 Peter 
+ 1:1–2\, 10–12\, 2:6–10\nGospel: Mark 12:1–12\nOur venerable father
+  Ephrem the Syrian (also read\; a parish may read one set or both):\nEpist
+ le: Galatians 5:22–6:2\nGospel: Matthew 11:27–30\n\nAsked of all: No m
+ eat\, or another act of penance (Friday).\n\nReadings\, saints\, feasts an
+ d prayers: https://www.byzantinecatholiclouisiana.com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280129@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280129
+DTEND;VALUE=DATE:20280130
+SUMMARY:The Translation of the Relics of the Holy Bishop and Martyr Ignatiu
+ s of Antioch
+DESCRIPTION:Saturday of the 37th week after Pentecost\nWe remember: The Tra
+ nslation of the Relics of the Holy Bishop and Martyr Ignatius of Antioch\n
+ \nReadings:\nOf the day:\nEpistle: 1 Thessalonians 5:14–23\nGospel: Luke
+  17:3–10\nTranslation of the relics of the holy bishop and martyr Ignati
+ us of Antioch (also read\; a parish may read one set or both):\nEpistle: H
+ ebrews 4:14–5:6\nGospel: Mark 9:33–41\n\nNo fast today.\n\nReadings\, 
+ saints\, feasts and prayers: https://www.byzantinecatholiclouisiana.com/pr
+ ay.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280130@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280130
+DTEND;VALUE=DATE:20280131
+SUMMARY:37th Sunday after Pentecost (Sunday of Zacchaeus)
+DESCRIPTION:Tone 4\nWe remember: The Three Holy Hierarchs: Basil the Great\
+ , Gregory the Theologian and John Chrysostom\; The Holy Bishop-Martyr Hipp
+ olytus\n\nReadings:\nSunday:\nMatins Gospel: Luke 24:1–12\nEpistle: 1 Ti
+ mothy 4:9–15\nGospel: Luke 19:1–10\nThe Three Holy Hierarchs: Basil th
+ e Great\, Gregory the Theologian\, and John Chrysostom (also read\; a pari
+ sh may read one set or both):\nEpistle: Hebrews 13:7–16\nGospel: Matthew
+  5:14–19\n\nNo fast today.\n\nReadings\, saints\, feasts and prayers: ht
+ tps://www.byzantinecatholiclouisiana.com/pray.html
+URL:https://www.byzantinecatholiclouisiana.com/pray.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:church-year-20280131@byzantinecatholiclouisiana.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20280131
+DTEND;VALUE=DATE:20280201
+SUMMARY:The Holy Wonder-workers and Unmercenary Healers Cyrus and John
+DESCRIPTION:Monday of the 38th week after Pentecost\nWe remember: The Holy 
+ Wonder-workers and Unmercenary Healers Cyrus and John\n\nReadings:\nEpistl
+ e: 1 Peter 2:21b–3:9\nGospel: Mark 12:13–17\n\nNo fast today.\n\nReadi
+ ngs\, saints\, feasts and prayers: https://www.byzantinecatholiclouisiana.
+ com/pray.html
 URL:https://www.byzantinecatholiclouisiana.com/pray.html
 TRANSP:TRANSPARENT
 END:VEVENT
